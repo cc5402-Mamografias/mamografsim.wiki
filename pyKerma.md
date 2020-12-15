@@ -1,5 +1,7 @@
 # __pyKerma__
 
+[Repositorio de pyKerma](https://github.com/cc5402-Mamografias/pyKerma)
+
 Es un servidor Flask necesario para el buen funcionamiento del simulador. Su rol es realizar las siguientes operaciones:
 - Generación de imágenes de mamografías
 - Cálculo del kerma en el aire
