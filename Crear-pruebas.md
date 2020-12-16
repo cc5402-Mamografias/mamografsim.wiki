@@ -2,7 +2,12 @@ Agregar una prueba consiste en que la prueba aparezca en el formulario que apare
 
 La prueba aparece en el seleccionador de pruebas al usar el simulador si esta fue seleccionada en el formulario de la actividad.
 
+***
+
 PARA NO OlVIDAR PASOS:
--agregar field a base de datos en install.xml
--agregar al formulario lo correspondiente
--crear plantilla html con el nombre correcto
+* agregar field a base de datos en install.xml
+* agregar al formulario lo correspondiente
+* crear plantilla html con el nombre correcto
+
+
+
