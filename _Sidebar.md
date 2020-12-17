@@ -1,5 +1,5 @@
 ### [Crear pruebas](Crear%20pruebas)
-
+- [Agregar prueba a la base de datos.](Agregar-prueba-a-la-base-de-datos)
 ### Archivos
 - [main.js](main.js)
 - [herramientas.js](herramientas.js)
