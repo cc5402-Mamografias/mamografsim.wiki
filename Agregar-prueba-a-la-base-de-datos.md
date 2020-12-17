@@ -34,3 +34,5 @@ Los argumentos que necesita este field son:
     * NOTNULL: Se recomienda que sea "true", para evitar que por error una prueba no tenga label.
     * SEQUENCE: Debe ser "false" ya que no es una secuencia.
     * COMMENT: Contiene un string que describe al field. El estándar utilizado actualmente es "Label prueba de " + nombre de la prueba. Ej: COMMENT="Label prueba de compresión"
+### Opcionales
+Los fields opcionales corresponden a los fields de los errores de la prueba si es que tiene y a información extra que se quiera configurar sobre la prueba desde el formulario de configuración de la actividad.
