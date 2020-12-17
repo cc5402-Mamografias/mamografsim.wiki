@@ -28,7 +28,7 @@ Los argumentos que necesita este field son:
 
     Este field determina el label que tendrá la imagen en el formulario y en el seleccionador de pruebas dentro del simulador.
 Los argumentos que necesita este field son:
-    * NAME: Debe tener el nombre de la prueba (NAME del field de disponibilidad) + "_label". Por Ej. Para la prueba de compresión, hay un field de disponibilidad llamado "compresion" y el field de label se llama "compresion_label".
+    * NAME: Debe tener el nombre de la prueba (NAME del field de disponibilidad) + "_label". Por Ej. Para la prueba de compresión, se tiene un field de disponibilidad llamado "compresion" y el field de label se llama "compresion_label".
     * TYPE: Requiere ser "text". Esto por que el valor que se guarda en este field es un string.
     * LENGTH: El largo máximo del string. 
     * NOTNULL: Se recomienda que sea "true", para evitar que por error una prueba no tenga label.
