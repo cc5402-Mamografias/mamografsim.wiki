@@ -8,6 +8,10 @@ La prueba aparece en el seleccionador de pruebas al usar el simulador si esta fu
 1. [Agregar prueba a la base de datos.](Agregar-prueba-a-la-base-de-datos)
 
 
+
+
+***
+
 PARA NO OlVIDAR PASOS:
 * agregar field a base de datos en install.xml
 * agregar al formulario lo correspondiente
