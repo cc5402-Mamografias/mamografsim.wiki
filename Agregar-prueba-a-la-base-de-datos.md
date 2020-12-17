@@ -19,5 +19,7 @@ Se requieren dos fields, uno corresponde a la disponibilidad de la prueba y otro
 Los argumentos que necesita este field son:
     * NAME: Corresponde al nombre de la prueba. Es importante recordar este nombre, ya que se debe utilizar en el archivo mod_form.php y main.js en otros pasos.
     * TYPE: Requiere ser "text". Esto por que el valor que se guarda en este field es el valor de NAME o "".
+    * LENGTH: El largo máximo del string.
+    * NOTNULL: Debe ser 
 
 
