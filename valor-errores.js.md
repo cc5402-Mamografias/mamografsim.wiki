@@ -1,4 +1,4 @@
-Archivo encargado de convertir los errores guardados en la base de datos a valores que se pasan al (mamógrafo)[maquina.js].
+Archivo encargado de convertir los errores guardados en la base de datos a valores que se pasan al [mamógrafo](maquina.js).
 La estructura de un error es la siguiente:
 
 ```
