@@ -9,5 +9,5 @@ Hacer paginas (propuestas)
 - [Elementos del simulador](Simulador) *Mencionar aquí las interfaces, botones y demás*
 
 Paginas que no estan en la barra lateral
-- [Instalacion Ambiente de Desarrollo](Instalacion%20Ambiente%20de%20Desarrollo)
+- [Instalacion Ambiente de Desarrollo](Instalacion---Ambiente-de-Desarrollo)
 - [pyKerma](pyKerma)
