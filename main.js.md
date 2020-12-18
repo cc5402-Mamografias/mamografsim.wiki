@@ -2,7 +2,7 @@ Archivo principal del simulador encargado de iniciar y operar el simulador. A co
 
 ### Clase Main
 
-Contiene el [mamógrafo](maquina.js), las [herramientas](herramientas.js) y los [elementos interactivos](Pedales%20y%20Perillas) del mamógrafo. Además se encarga de crear los botones de selección para cada herramienta.
+Contiene el [mamógrafo](maquina.js), las [herramientas](herramientas.js) y los [elementos interactivos](util.js) del mamógrafo. Además se encarga de crear los botones de selección para cada herramienta.
 
 Actúa como intermediario entre las acciones del usuario y el mamógrafo.
 
