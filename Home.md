@@ -1,7 +1,7 @@
 Welcome to the mamografsim wiki!
 
 Hacer paginas (links muertos)
-- [vista.js](vista.js)
+- ninguno
 
 Hacer paginas (propuestas)
 - [Bugs conocidos y cambios propuestos](Bugs%20conocidos%20y%20cambios%20propuestos)
