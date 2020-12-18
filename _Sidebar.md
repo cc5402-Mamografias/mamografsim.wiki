@@ -4,6 +4,7 @@
 - [main.js](main.js)
 - [maquina.js](maquina.js)
 - [herramientas.js](herramientas.js)
+- [vista.js](vista.js)
 - [valor-errores.js](valor-errores.js)
 - [utils.js](utils.js)
 - [control-panel.js](control-panel.js)
