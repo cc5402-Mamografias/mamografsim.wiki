@@ -1,23 +1,5 @@
-# __Simulador de Control de Calidad en Mamógrafos__ #
 
-El *Simulador de Control de Calidad en Mamógrafos* es una herramienta que permite recrear de manera virtual, pruebas reales de control de calidad en equipos de mamografía.
-
-Esta herramienta es un plugin diseñado para ser integrado en la plataforma de aprendizaje e-learning Moodle, en el módulo correspondiente al Diplomado de Mamografía del Departamento de Tecnología Médica de la Universidad de Chile.
-
-Está escrito mayormente en código Javascript, y para su desarrollo se utilizaron tecnologías como Docker y Node para facilitar el trabajo.
-
-A continuación se describen los pasos para instalar todo lo necesario para su puesta en marcha, y las condiciones que deben seguirse en la continuación del desarrollo de este plugin.
-
-
-## __Licencia__
-
-2020 cc5402-Mamografías
-
-Este programa es software libre: puedes redistribuirlo y/o modificarlo bajo los términos de la Licencia Pública General de GNU publicada por la Fundación de Software Libre, ya sea la versión 3 de la Licencia, o (a su elección) cualquier versión posterior.
-
-Este programa se distribuye con la esperanza de que sea útil, pero SIN NINGUNA GARANTÍA; sin siquiera la garantía implícita de COMERCIABILIDAD o APTITUD PARA UN PROPÓSITO PARTICULAR. Vea la Licencia Pública General de GNU para más detalles.
-
-Debería haber recibido una copia de la Licencia Pública General de GNU junto con este programa. Si no, ver <http://www.gnu.org/licenses/>.
+En esta página se documentan los pasos y requisitos para montar un servidor de desarrollo local para el plugin de moodle. Este servidor de desarrollo requiere tener instalado Docker y Docker-compose!
 
 
 ## __Puesta en marcha__
@@ -57,10 +39,9 @@ sudo usermod -aG docker $USER
 
 ### __Clonar repositorio moodle-docker__
 
-Una vez que ya se ha instalado Docker, se debe clonar el repositorio que permite desplegar Moodle a través de docker: https://github.com/cc5402-Mamografias/moodle-docker. De preferencia, este respositorio debe ser clonado en la misma ruta del repositorio de moodle.
+Una vez que ya se ha instalado Docker, se debe clonar el repositorio que permite desplegar Moodle a través de docker: https://github.com/cc5402-Mamografias/moodle-docker. De preferencia, este respositorio debe ser clonado en la misma ruta del repositorio de moodle. Se recomienda leer el README del proyecto moodle-docker para entender su uso. 
 
 ### __Desplegar Moodle por medio de Docker__
-
 
 Ahora se deben ejecutar los comandos indicados en el README de docker (`moodle-docker`), son los que se listan a continuación:
 ```
@@ -77,7 +58,7 @@ El siguiente comando iniciará los contenedores, puede tardar un poco debido a l
 ```
 bin/moodle-docker-compose up -d
 ```
-Luego del comando anterior, deberían quedarn cinco contenedores inicializados.
+Luego del comando anterior, deberían quedar cinco contenedores inicializados.
 
 
 ### __Instalar Node Version Manager (NVM), Node y grunt__
