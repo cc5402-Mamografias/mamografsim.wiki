@@ -1,7 +1,6 @@
 Welcome to the mamografsim wiki!
 
 Hacer paginas (links muertos)
-- [Pedales y Perillas](Pedales%20y%20Perillas)
 - [vista.js](vista.js)
 
 Hacer paginas (propuestas)
