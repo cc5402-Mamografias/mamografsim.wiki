@@ -1,10 +1,12 @@
 
-En esta página se documentan los pasos y requisitos para montar un servidor de desarrollo local para el plugin de moodle. Este servidor de desarrollo requiere tener instalado Docker y Docker-compose!
+En esta página se documentan los pasos y requisitos para montar un servidor de desarrollo local para el plugin de moodle. 
 
+Los requisitos principales corresponden a Docker, Docker-compose y node. Los pasos corresponden a: 
 
-## __Puesta en marcha__
-
-Se detallan en esta sección los pasos para instalar cada una de las tecnologías necesarias para visualizar e interactuar con el plugin en la plataforma de Moodle en un ambiente local.
+1. Descargar el código base de Moodle
+2. Montar un servidor Docker de Desarrollo 
+3. Instalar Grunt para compilar el código base de Moodle y el plugin. 
+4. 
 
 ### __Clonar Moodle__
 
@@ -185,11 +187,17 @@ Cada vez que al plugin se le introduzca nuevo código Javascript, éste se debe 
 grunt amd
 ```
 
-Es posible que el comando anterior arroje errores o warning debido a problemas de linting. Si no se quieren considerar estos errores, se puede forzar la compliación con el comando:
+Es posible que el comando anterior arroje errores o warning debido a problemas de linting. Si no se quieren considerar estos errores, se puede forzar la compilación con el comando:
 
 ```
 grunt amd --force
 ```
+Es importante que corra este comando en la carpeta del plugin y no en la base de moodle, para compilar únicamente el código del proyecto.
+
+
+### Reinstalar el plugin
+
+Cambios a la base de datos del plugin requieren que este se reinstale, este proceso eliminará todas las instancias del plugin. La reinstalación se puede hacer desde el panel de administración del servidor, para esto, vaya al panel de administración -> Plugins -> Plugins Overview. Luego busque el plugin Mamografsim y aprete en desinstalar. Este proceso no elimina el código del plugin, si quisiera desinstalar de verdad, tendría que borrarlo manualmente, para un reinstalación, no lo borre! A continuación el sistema detectará automáticamente el código del plugin y le solicitará comenzar el proceso para instalarlo, siga el proceso para reinstalar el plugin. 
 
 ### __Borrar caché__
 
