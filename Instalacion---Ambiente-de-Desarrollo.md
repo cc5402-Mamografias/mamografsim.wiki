@@ -65,6 +65,7 @@ bin/moodle-docker-compose up -d
 ```
 Luego del comando anterior, deberían quedar cinco contenedores inicializados.
 
+<hr>
 
 ### __Instalar Node Version Manager (NVM), Node y grunt__
 
@@ -72,7 +73,7 @@ Dado que el plugin está desarrollado mayormente en Javascript, es necesario ins
 
 Los pasos para instalar `nvm`, `Node` y `grunt` se describen en el link: https://docs.moodle.org/dev/Javascript_Modules#Install_NVM_and_Node. También se listan a continuación:
 
-<hr> 
+
 #### __Instalar NVM__
 
 Se sugiere instalar nvm, dado que es la forma recomendada de instalar NodeJS. Para instalar nvm se deben seguir las instrucciones del siguiente link: https://github.com/nvm-sh/nvm
@@ -132,7 +133,9 @@ bin/moodle-docker-compose exec webserver php admin/cli/install_database.php --ag
 - contraseña: __test__
 
 Si la base de datos se elimina por alguna razón, se debe volver a correr el comando anterior para contar con el usuario de prueba.
+
 <hr> 
+
 ### __Instalar plugin en moodle__
 
 Ya se han clonado los repositorios y se han instalado las tecnologías necesarias. Ahora se debe instalar el plugin Mamografsim en Moodle de modo que quede disponible para ser agregado a un curso en esta plataforma. Para esto se debe clonar el repositorio del plugin (mamografsim) en la carpeta _mod_ dentro del código base de Moodle. Luego entrar como administrador al sistema desde el navegador, Moodle habra detectado el nuevo plugin y le solicitará confirmar la instalación. 
@@ -147,12 +150,15 @@ Para agregar el plugin al curso se debe seleccionar la primera sección, aquella
 Una vez hecho todo lo anterior, aparecerá la interfaz de inicio del simulador. Desde aquí se puede interactuar con él.
 
 Puede ser que la frase *Cargando...* aparezca por un tiempo prolongado. Una de las posibles causas es un error en la compilación. Para corregir ello se deben eliminar los archivos `botones-pasos.min.js.map` y `botones-pasos.min.jsbotones-pasos.min.js` de la carpeta `moodle/mod/mamografsim/amd/build/`.
+
 <hr>
+
 ### Instalar PyKerma
 
 Pykerma corresponde a un servidor auxiliar para el plugin, corresponde a un servidor Flask con una api rest para poder realizar ciertos cálculos auxiliares (cálculo del kerma en el aire y generación de imágenes) en un backend python y responder al front. El proceso de instalación de PyKerma está bien detallado en el README del proyecto: [PyKerma](https://github.com/cc5402-Mamografias/mamografsim/wiki/pyKerma)
 
 <hr>
+
 ## __Desarrollo__
 
 Durante el desarrollo es necesario seguir ciertos pasos con el fin de observar las nuevas funcionalidades integradas.
