@@ -4,11 +4,12 @@ En esta página se documentan los pasos y requisitos para montar un servidor de 
 Los requisitos principales corresponden a Docker, Docker-compose y node. Los pasos corresponden a: 
 
 1. Descargar el código base de Moodle
-2. Montar un servidor Docker de Desarrollo 
+2. Montar un servidor Docker de Desarrollo utilizando Docker. 
 3. Instalar Grunt para compilar el código base de Moodle y el plugin. 
-4. 
+4. Instalar PyKerma, servido auxiliar en Flask. 
+5. Guías para el desarrollo.
 
-### __Clonar Moodle__
+### __Clonar/Descargar código base de Moodle__
 
 Primero se debe obtener el código fuente de la última versión estable de Moodle. Esto se puede hacer de dos formas:
 
@@ -18,8 +19,8 @@ Primero se debe obtener el código fuente de la última versión estable de Mood
 
 Luego se debe clonar el repositorio del plugin __Mamografsim__ en la ruta `moodle/mod/` (mod es un módulo que se encuentra en el código base de moodle). El repositorio se encuentra disponible en: https://github.com/cc5402-Mamografias/mamografsim. Una vez clonado, en el código fuente de moodle debería existir la ruta `moodle/mod/mamografsim/`.
 
-
-### __Instalación de docker__
+### __Montar un servidor Docker de Desarrollo utilizando Docker__
+#### __Instalación de docker__
 
 Se recomienda utilizar `docker` y `docker-compose` para evitar instalar todas las dependencias necesarias.
 
@@ -34,14 +35,14 @@ Docker Compose:
 
 - Ubuntu: https://docs.docker.com/compose/install/
 
-Es importante agregar al usuario que corresponde al grupo de Docker para poder ejecutar comandos sin `sudo`:
+Puede agregar su usuario al grupo de Docker para poder ejecutar comandos sin `sudo`:
 ```
 sudo usermod -aG docker $USER
 ```
 
-### __Clonar repositorio moodle-docker__
+#### __Clonar Repositorio moodle-docker__
 
-Una vez que ya se ha instalado Docker, se debe clonar el repositorio que permite desplegar Moodle a través de docker: https://github.com/cc5402-Mamografias/moodle-docker. De preferencia, este respositorio debe ser clonado en la misma ruta del repositorio de moodle. Se recomienda leer el README del proyecto moodle-docker para entender su uso. 
+Una vez que ya se ha instalado Docker, se debe clonar el repositorio que permite desplegar Moodle a través de Docker: https://github.com/cc5402-Mamografias/moodle-docker. De preferencia, este respositorio debe ser clonado en la misma ruta del repositorio de moodle. Se recomienda leer el README del proyecto moodle-docker para entender su uso. 
 
 ### __Desplegar Moodle por medio de Docker__
 
@@ -70,11 +71,11 @@ Dado que el plugin está desarrollado mayormente en Javascript, es necesario ins
 Los pasos para instalar `nvm`, `Node` y `grunt` se describen en el link: https://docs.moodle.org/dev/Javascript_Modules#Install_NVM_and_Node. También se listan a continuación:
 
 
-### __Instalar NVM__
+#### __Instalar NVM__
 
 Se sugiere instalar nvm, dado que es la forma recomendada de instalar NodeJS. Para instalar nvm se deben seguir las instrucciones del siguiente link: https://github.com/nvm-sh/nvm
 
-### __Instalar NodeJS__
+#### __Instalar NodeJS__
 
 Node se debe instalar en el directorio donde se encuentra el código fuente de moodle. Para ello, en la ruta `moodle/` se deben ejecutar los siguientes comandos:
 
@@ -90,7 +91,7 @@ Si el uso de Node es principalmente para este proyecto, se recomienda definir la
 nvm alias default v14.15.0
 ```
 
-### __Instalar grunt__
+#### __Instalar grunt__
 
 Grunt también debe ser instalado en la ruta `moodle/`:
 
@@ -102,7 +103,7 @@ npm install -g grunt-cli
 
 Si se muentran algunos problemas asociados a vulnerabilidades, se deben omitir dado que ya no aplican.
 
-### __Compilar plugin__
+#### __Compilar plugin__
 
 En la ruta `moodle/mod/mamografsim/` ejecutar:
 ```
@@ -132,11 +133,10 @@ Si la base de datos se elimina por alguna razón, se debe volver a correr el com
 
 ### __Instalar plugin en moodle__
 
-Ya se han clonado los repositorios y se han instalado las tecnologías necesarias. Ahora se debe instalar el plugin Mamografsim en Moodle de modo que quede disponible para ser agregado a un curso en esta plataforma.
+Ya se han clonado los repositorios y se han instalado las tecnologías necesarias. Ahora se debe instalar el plugin Mamografsim en Moodle de modo que quede disponible para ser agregado a un curso en esta plataforma. Para esto se debe clonar el repositorio del plugin en la carpeta _mod_ dentro del código base de Moodle. Luego entrar como administrador al sistema desde el navegador, Moodle habra detectado el nuevo plugin y le solicitará confirmar la instalación. 
 
-En el navegador, dirigirse a `localhost:8000`. Allí, apretar `log in` en la esquina superior derecha e ingresar con el usuario recién creado. En el menú lateral izquierdo se debe clickear la sección *Site Administration* > *Plugins* > *Install plugins*. Allí debería aparecer automáticamente la opción de instalar el nuevo plugin detectado.
 
-### __Añadir plugin a un curso__
+#### __Añadir plugin a un curso__
 
 En la sección *Site Home*, clickear *Add a new course*. Luego, completar los campos necesarios y guardar (*Save and Display*). Posterior a esto, aparecerá un menú lateral con la información del curso.
 
@@ -146,6 +146,9 @@ Una vez hecho todo lo anterior, aparecerá la interfaz de inicio del simulador. 
 
 Puede ser que la frase *Cargando...* aparezca por un tiempo prolongado. Una de las posibles causas es un error en la compilación. Para corregir ello se deben eliminar los archivos `botones-pasos.min.js.map` y `botones-pasos.min.jsbotones-pasos.min.js` de la carpeta `moodle/mod/mamografsim/amd/build/`.
 
+### Instalar PyKerma
+
+Pykerma corresponde a un servidor auxiliar para el plugin, corresponde a un servidor Flask con una api rest para poder realizar ciertos cálculos auxiliares (cálculo del kerma en el aire y generación de imágenes) en un backend python y responder al front. El proceso de instalación de PyKerma está bien detallado en el README del proyecto: [PyKerma](https://github.com/cc5402-Mamografias/mamografsim/wiki/pyKerma)
 
 ## __Desarrollo__
 
