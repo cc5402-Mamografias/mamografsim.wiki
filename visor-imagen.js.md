@@ -1,3 +1,5 @@
+## Descripción General:
+
 Este módulo controla el visor de una imagen "tomada" por el mamógrafo. Se relaciona con la herramienta Fantoma y el Panel de Resultados. Este método utiliza la librería Konva.js para un manejo avanzado de canvas. 
 
 Este módulo se construye como una única clase ES6.
