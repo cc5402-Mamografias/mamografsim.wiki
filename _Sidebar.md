@@ -22,3 +22,9 @@
 - [plantilla-rendimiento.js](plantilla-rendimiento.js)
 
 ### [Simulador](Simulador)
+
+### Otros
+- [Bugs conocidos y cambios propuestos](Bugs-conocidos-y-cambios-propuestos)
+- [Cambio-en-panel-de-control](Cambio-en-panel-de-control)
+- [Cambios estéticos](Cambios-estéticos)
+- [Features propuestas](Features-propuestas)
