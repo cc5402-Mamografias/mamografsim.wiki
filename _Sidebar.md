@@ -10,3 +10,4 @@
 - [control-panel.js](control-panel.js)
 - [panel-resultados.js](panel-resultados.js)
 - [plantillas.js](plantillas.js)
+- [plantilla-rendimiento.js](plantilla-rendimiento.js)
