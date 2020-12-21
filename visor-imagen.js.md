@@ -8,7 +8,7 @@ Este módulo se construye como una única clase ES6.
 Este método inicializa los atributos de la clase, se obtiene el visor de imagen del DOM y se setea el botón para cerrar este panel. 
 Recibe como argumento la función actualizar, esta función corresponde a la función actualizar del estado general del simulador (método de la clase principal Main.js) 
 
-*Nota*: Este constructor recibe un argumento mamografo que no se está actualizando por lo que se debe borrar.
+*Nota: Este constructor recibe un argumento mamografo que no se está actualizando por lo que se debe borrar.*
 
 ### método show():
 Este método se utiliza para mostrar el panel. 
