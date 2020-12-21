@@ -28,9 +28,9 @@
 
 #### Plantillas:
 - [plantillas.js](plantillas.js)
-- [plantilla-compresion.js (P) ](plantilla-compresion.js)
-- [plantilla-imagen.js (P) ](plantilla-imagen.js)
-- [plantilla-rendimiento.js (P)](plantilla-rendimiento.js)
+- [plantilla-compresion.js (P) ](plantillas.js#plantillacompresion)
+- [plantilla-imagen.js (P) ](plantillas.js#plantillaimagen)
+- [plantilla-rendimiento.js (P)](plantillas.js#plantillarendimiento)
 
 #### HTML: 
 
