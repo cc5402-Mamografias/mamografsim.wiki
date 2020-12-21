@@ -4,7 +4,7 @@ La primera interfaz que se muestra al ejecutar una instancia del plugin, es la d
 
 El simulador de mamógrafos es una forma de realizar pruebas de calidad sobre equipos defectuosos o en buen estado sin la necesidad de requerir varios ejemplares con las fallas a evaluar. A continuación, se muestra cómo se ve una instancia del simulador:
 
-![Imagen del simulador](https://user-images.githubusercontent.com/22508602/102665821-50056d00-4164-11eb-8ba8-67395a8f0b57.png)
+![Imagen del Simulador](https://user-images.githubusercontent.com/21973732/102795485-a3a5cf80-438b-11eb-88db-1e3bc7a4d66f.png)
 
 Se puede observar que la interfaz se divide en 5 secciones:
 - **Pasos de la prueba**
@@ -16,4 +16,5 @@ Se puede observar que la interfaz se divide en 5 secciones:
 Además, existen botones que no corresponden a las secciones anteriores:
 - **Volver**: Regresar a la selección de pruebas.
 - **Ayuda**: Ver material guía para usar el simulador (actualmente no implementado).
+- **Ver más Herramientas**: Despliega el conjunto completo de herramientas disponibles.
 - **Hoja de Resultados**: Abrir la plantilla para ingresar los resultados obtenidos.
