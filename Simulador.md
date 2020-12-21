@@ -17,7 +17,6 @@ Se puede observar que la interfaz se divide en 5 secciones:
 
 Además, existen botones que abren otras interfaces y/o no corresponden a las secciones anteriores:
 - **Volver**: Regresar a la selección de pruebas.
-- **Ayuda**: Ver material guía para usar el simulador (actualmente no implementado).
 - **Ver más Herramientas**: Despliega el conjunto completo de herramientas disponibles.
 - **Hoja de Resultados**: Abrir la plantilla para ingresar los resultados obtenidos.
 
