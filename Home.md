@@ -1,7 +1,7 @@
 Welcome to the mamografsim wiki!
 
 Hacer paginas (links muertos)
-- [Planilla de resultados](Planilla-de-resultados)
+- [Plantilla de resultados](Plantilla-de-resultados)
 
 Hacer paginas (propuestas)
 - [Bugs conocidos y cambios propuestos](Bugs%20conocidos%20y%20cambios%20propuestos)
