@@ -10,20 +10,20 @@ Recibe como argumento la función actualizar, esta función corresponde a la fun
 
 *Nota*: Este constructor recibe un argumento mamografo que no se está actualizando por lo que se debe borrar.
 
-### método show:
+### método show():
 Este método se utiliza para mostrar el panel. 
 
-### método hide:
+### método hide():
 Este método se utiliza para ocultar el panel y actualiza el estado del mamografo.
 Al actualizar el estado del mamografo, la herramienta fantoma tomará las mediciones tomadas por los círculos y las mostrará en el panel de resultados.  
 
 ### método load_image(img):
 Este método se utiliza para setear la imagen a visualizar. Recibe la imagen como argumento. 
 
-### método reset:
+### método reset():
 Este método se utiliza para devolver los atributos a su valor por defecto. 
 
-### método get_results:
+### método get_results():
 Este método se utiliza para obtener los valores de promedio y desviación estándar que están midiendo en este momento los "circulos".
 
 ### método get_mean_std(x, y):
@@ -34,7 +34,7 @@ Dado un punto x,y (argumentos de la función) obtiene los pixeles de la imagen o
 *USO* Esta función se invoca como callback cada vez que se mueven los círculos. Recalcula el valor de promedio y std, y actualiza el atributo de la clase correspondiente a estos valores. 
 
 
-### método init:
+### método init():
 
 Este método inicializa el visor como un canvas. 
 - Aca se utiliza la librería Konva.js para crear un canvas que contiene la imagen tomada por el mamografo (y previamente seteada con load_img(img)). 
