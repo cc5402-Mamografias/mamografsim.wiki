@@ -1,0 +1,8 @@
+Al realizar pruebas de usuario se llegó a la conclusión de que un cambio estético a 4 componentes mejoraría la usabilidad de este simulador. Estos se detallan a continuación:
+
+1. # Vista Top-down del receptor de imagen
+Al seleccionar una herramienta posicionable (detector de raciación o fantoma), el simulador permite observar el mamógrafo desde otra perspectiva. La imagen que se utiliza actualmente para representar el receptor del mamógrafo, no le permite al usuario saber con completa claridad cuál es la pared torácica. Es por esto que se propone generar una nueva imagen donde esto sea más evidente o añadir una pequeña imagen de un mamógrafo y en esta se indique cual es la perspectiva que representa esta vista.
+
+3. # Planilla de Resultados en prueba Rendimiento: Repetibilidad y Linealidad
+En esta planilla se calculan diferentes valores: promedio, desviación estándar, repetibilidad, rendimiento y linealidad. Mejoraría la comprensión de la prueba si en la planilla estuvieran de forma explícita las fórmulas que se utilizan para calcular estos valores, dichas formulas se detallan a continuación:
+* repetibilidad = 
