@@ -49,7 +49,15 @@ Desglosando los parámetros de la imagen en orden:
 
 ### Vista del Mamógrafo
 
+Está vista muestra el mamógrafo en su estado actual. Si hay alguna herramienta en uso, esta se muestra aquí. En el visor de la máquina se puede observar la fuerza ejercida y la altura del compresor. Estos valores son los medidos por el equipo y no son necesariamente los valores reales.
+
 ![Mamografo](https://user-images.githubusercontent.com/21973732/102802294-3008c000-4395-11eb-8433-fb5c0df4eeb7.png)
+
+Hay dos elementos que son interactivos en la vista: los pedales que se ven en la parte inferior y las perillas que se resaltan en la siguiente imagen.
+
+![Perillas](https://user-images.githubusercontent.com/22508602/102816611-17a49f80-43ad-11eb-8c5d-74f2a42f0682.png)
+
+Ambos sirven para subir o bajar el compresor. Los pedales corresponden al movimiento automático y las perillas al movimiento manual.
 
 ***
 
