@@ -1,6 +1,11 @@
+### Instalación
+
 ### [Crear pruebas](Crear-pruebas)
 - [Agregar prueba a la base de datos.](Agregar-prueba-a-la-base-de-datos)
 - [Agregar prueba al formulario](Agregar-prueba-al-formulario)
+
+### Arquitectura
+
 ### Módulos
 - [main.js](main.js)
 - [maquina.js](maquina.js)
