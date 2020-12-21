@@ -17,6 +17,6 @@ Paginas que no estan en la barra lateral
   - botones-pasos.js
   - drag-drop-receptor.js
   - habitacion.js
-  - plantillas-imagen.js
+  - plantilla-imagen.js
   - visor-imagen.js
   - vista-top-down.js
