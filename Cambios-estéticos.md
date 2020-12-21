@@ -5,5 +5,10 @@ Al seleccionar una herramienta posicionable (detector de raciación o fantoma), 
 
 ### 2. Planilla de Resultados en prueba Rendimiento: Repetibilidad y Linealidad
 En esta planilla se calculan diferentes valores: promedio, desviación estándar, repetibilidad, rendimiento y linealidad. Mejoraría la comprensión de la prueba si en la planilla estuvieran de forma explícita las fórmulas que se utilizan para calcular estos valores, dichas formulas se detallan a continuación:
-* repetibilidad = <img src="https://latex.codecogs.com/gif.latex?O_t=\text { \frac{100 * dev_est}/{promedio} } t " /> 
-![equation](https://latex.codecogs.com/gif.latex?%5Cfrac%7B100%5Ccdot%20desviacion%20estandar%7D%7Bpromedio%7D)
+* Repetibilidad = ![equation](https://latex.codecogs.com/gif.latex?%5Cfrac%7B100%5Ccdot%20desviacion%20estandar%7D%7Bpromedio%7D)
+
+* Rendimiento = ![equation](https://latex.codecogs.com/gif.latex?%5Cfrac%7Bpromedio%7D%7BmAs%7D)
+
+* Linealidad = ![equation](https://latex.codecogs.com/gif.latex?%5Cfrac%7B100%5Ccdot%20%7Crendimiento2%20-%20rendimiento1%7C%7D%7Brendimiento1%20&plus;%20rendimiento2%7D)
+
+*Rendimiento normalizado = ![equation]
