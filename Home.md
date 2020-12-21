@@ -14,7 +14,6 @@ Paginas que no estan en la barra lateral
 - [pyKerma](pyKerma)
 
 - Lista de Componentes faltantes: 
-  - botones-pasos.js
   - drag-drop-receptor.js
   - habitacion.js
   - plantilla-imagen.js
