@@ -31,7 +31,7 @@ Este método se utiliza para obtener los valores de promedio y desviación está
 Este método corresponde a una función auxiliar para calcular el promedio y desviación estándar del área encerrada por los círculos.
 Dado un punto x,y (argumentos de la función) obtiene los pixeles de la imagen original que se encuentren encerrados bajo un cuadrado de alto 20 y ancho 20 con centro en x,y. Luego sobre estos pixeles se calcula el valor promedio y la desviación estándar. 
 
-*USO* Esta función se invoca como callback cada vez que se mueven los círculos. Recalcula el valor de promedio y std, y actualiza el atributo de la clase correspondiente a estos valores. 
+**USO**: Esta función se invoca como callback cada vez que se mueven los círculos. Recalcula el valor de promedio y std, y actualiza el atributo de la clase correspondiente a estos valores. 
 
 
 ### método init():
