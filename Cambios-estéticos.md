@@ -11,4 +11,7 @@ En esta planilla se calculan diferentes valores: promedio, desviación estándar
 
 * ![equation](https://latex.codecogs.com/gif.latex?Linealidad%20%3D%20%5Cfrac%7B100%5Ccdot%20%7Crendimiento2%20-%20rendimiento1%7C%7D%7Brendimiento1%20&plus;%20rendimiento2%7D)
 
-*Rendimiento normalizado = ![equation]
+* ![equation](https://latex.codecogs.com/gif.latex?Rendimiento%20normalizado%20%3D%20%5Cfrac%7Bpromedio%28rendimiento1%2C%20rendimiento2%2C%20rendimiento3%29%7D%7B0.6%7D)
+
+Además se podría utilizar una notación diferente para mostrar el resultado de los dos valores de linealidad calculados (L1 y L2), pues se confunde con la notación utilizada para las lecturas.
+
