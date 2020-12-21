@@ -9,3 +9,4 @@
 - [utils.js](utils.js)
 - [control-panel.js](control-panel.js)
 - [panel-resultados.js](panel-resultados.js)
+- [plantillas.js](plantillas.js)
