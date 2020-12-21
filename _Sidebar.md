@@ -32,6 +32,9 @@
 - [plantilla-imagen.js (P) ](plantilla-imagen.js)
 - [plantilla-rendimiento.js (P)](plantilla-rendimiento.js)
 
+#### HTML: 
+
+
 ### Otros
 - [Bugs conocidos y cambios propuestos](Bugs-conocidos-y-cambios-propuestos)
 - [Cambio-en-panel-de-control](Cambio-en-panel-de-control)
