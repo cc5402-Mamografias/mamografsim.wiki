@@ -8,7 +8,7 @@ Hacer paginas (propuestas)
 - [Arquitectura del simulador](Arquitectura)
 - [Elementos del simulador](Simulador) *Mencionar aquí las interfaces, botones y demás*
 - [Instalación Servidor - Deploy]()
-- [lang/en/mamografsim.php]()
+- [lang/en/mamografsim.php](lang-en-mamografsim.php)
 
 Paginas que no estan en la barra lateral
 - [Instalación Ambiente de Desarrollo](Instalacion---Ambiente-de-Desarrollo)
