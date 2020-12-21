@@ -20,6 +20,7 @@
 - [vista.js](vista.js)
 - [valor-errores.js](valor-errores.js)
 - [control-panel.js](control-panel.js)
+- [lang\en\mamografsim.php](lang\en\mamografsim.php)
 
 #### Plantillas:
 - [panel-resultados.js](panel-resultados.js)
