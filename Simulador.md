@@ -33,18 +33,22 @@ Bajo el texto, se encuentran dos botones que permiten avanzar y retroceder en lo
 
 ### Panel de Control del Mamógrafo
 
-Esta sección permite manipular los parámetros principales del mamógrafo:
-- kV
-- mAs
-- Modo de disparo
-- Filtro
-- Anodo
+Esta sección permite manipular los parámetros principales del mamógrafo, y realizar el disparo de radiación. Estos parámetros son importantes tanto para la prueba de Rendimiento (cálculo del Kerma), como para la de calidad de imagen, y en general, para cualquier prueba que requiera que el mamógrafo emita radiación. 
+
 
 ![Panel de control](https://user-images.githubusercontent.com/21973732/102798476-ed90b480-438f-11eb-88a3-ecff0f60d606.png)
+
+Desglosando los parámetros de la imagen en orden:
+- **kV**: *kilo Volt*. Rango: entre 22 y 35.
+- **mAs**: *mili Ampere segundo*. Rango: entre 10 y 200.
+- **Mode**: Determina el modo o configuración del disparo. Actualmente, no tienen mayor funcionalidad, salvo el modo *Auto Time* que deshabilita el input de **mAs** y le asigna un valor por defecto.
+- **Filter y Anode**: Permite seleccionar el filtro y ánodo a usar. Importante para el cálculo del kerma en la prueba de Rendimiento.
 
 ***
 
 ### Vista del Mamógrafo
+
+![Mamografo](https://user-images.githubusercontent.com/21973732/102802294-3008c000-4395-11eb-8433-fb5c0df4eeb7.png)
 
 ***
 
