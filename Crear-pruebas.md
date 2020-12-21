@@ -6,7 +6,7 @@ La prueba aparece en el seleccionador de pruebas al usar el simulador si esta fu
 ### Pasos para la creación de pruebas
 
 1. [Agregar prueba a la base de datos.](Agregar-prueba-a-la-base-de-datos)
-
+2. [Agregar prueba al formulario](Agregar-prueba-al-formulario)
 
 
 
