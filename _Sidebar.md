@@ -18,7 +18,6 @@
 - [pedal.js]()
 - [utils.js](utils.js)
 - [vista.js](vista.js)
-
 - [valor-errores.js](valor-errores.js)
 - [control-panel.js](control-panel.js)
 
