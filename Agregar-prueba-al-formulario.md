@@ -16,4 +16,7 @@ Opcionalmente, se pueden configurar cosas de la prueba en el formulario (como er
 
 Para el header de la sección se debe agregar lo siguiente:
 "$mform->addElement('header', 'nombre_del_header', get_string('nombre_del_header', 'mod_mamografsim'));"
-El texto del header es el obtenido con "get_string('nombre_del_header', 'mod_mamografsim')" (Ver lang/en/mamografsim.php)
+El texto del header es el obtenido con "get_string('nombre_del_header', 'mod_mamografsim')" (Ver [lang/en/mamografsim.php](lang-en-mamografsim.php))
+
+Luego se deben agregar los elementos del formulario. (Ej. Select).
+Para ello leer [Moodle form definition](https://docs.moodle.org/dev/lib/formslib.php_Form_Definition#Use_Fieldsets_to_group_Form_Elements).
