@@ -12,6 +12,7 @@ Inicializa el panel de pasos, le añade al panel 2 botones para controlar el flu
 
 Función para regresar al paso anterior de la plantilla de pasos. Desactiva el botón prevPaso si el paso al que se transiciona corresponde al 
 primer paso. 
+
 **USO** Esta función se aplica en el botón para paso previo en la interfaz de pasos.
 
 ## nextPaso()
