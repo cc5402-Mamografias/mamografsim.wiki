@@ -10,7 +10,7 @@ Este módulo se construye como una única clase ES6.
 Este método inicializa los atributos de la clase, se obtiene el visor de imagen del DOM y se setea el botón para cerrar este panel. 
 Recibe como argumento la función actualizar, esta función corresponde a la función actualizar del estado general del simulador (método de la clase principal Main.js) 
 
-*Nota: Este constructor recibe un argumento mamografo que no se está actualizando por lo que se debe borrar.*
+*Nota: Este constructor recibe un argumento mamógrafo que no se está actualizando por lo que se debe borrar.*
 
 ### método show():
 Este método se utiliza para mostrar el panel. 
@@ -33,18 +33,18 @@ Este método se utiliza para obtener los valores de promedio y desviación está
 Este método corresponde a una función auxiliar para calcular el promedio y desviación estándar del área encerrada por los círculos.
 Dado un punto x,y (argumentos de la función) obtiene los pixeles de la imagen original que se encuentren encerrados bajo un cuadrado de alto 20 y ancho 20 con centro en x,y. Luego sobre estos pixeles se calcula el valor promedio y la desviación estándar. 
 
-**USO**: Esta función se invoca como callback cada vez que se mueven los círculos. Recalcula el valor de promedio y std, y actualiza el atributo de la clase correspondiente a estos valores. 
+**USO**: Esta función se invoca como callback cada vez que se mueven los círculos, recalcula el valor de promedio y std, y actualiza el atributo de la clase correspondiente a estos valores. 
 
 
 ### método init():
 
 Este método inicializa el visor como un canvas. 
-- Aca se utiliza la librería Konva.js para crear un canvas que contiene la imagen tomada por el mamografo (y previamente seteada con load_img(img)). 
+- Aca se utiliza la librería Konva.js para crear un canvas que contiene la imagen tomada por el mamógrafo (y previamente seteada con load_img(img)). 
 - Se añaden dos círculos, de colores rojo y azul, los cuales se pueden arrastrar, a estos círculos se le añade un callback para cada vez que se muevan se actualice el valor de promedio y stdev de los pixeles encerrados por estos. 
 - Se añaden dos cuadros de texto, que muestran los valores de promedio y stdev medidos por cada círculo. 
 
 
-## Uso de esta Método: 
+## Uso de este Módulo: 
 
 Esta clase se importa e inicializa en el loop principal, en el archivo Main.js, Luego se le entrega como parámetro y es manipulada por la herramienta Fantoma, que se encuentra en el módulo herramientas.js.  
 
