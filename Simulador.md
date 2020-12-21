@@ -63,6 +63,20 @@ Ambos sirven para subir o bajar el compresor. Los pedales corresponden al movimi
 
 ### Herramientas
 
+Aquí es donde se seleccionan las herramientas a usar sobre el mamógrafo. Al hacer click en un botón, la herramienta correspondiente se coloca en el lugar adecuado.
+
+![Herramientas](https://user-images.githubusercontent.com/22508602/102821154-5a6a7580-43b5-11eb-9279-6afb576627a5.png)
+
+El botón **Ver más herramientas** abre una interfaz de herramientas expandida, para poder ver todas las herramientas disponibles en una vista más grande.
+
+![Herramientas expandidas](https://user-images.githubusercontent.com/22508602/102827092-b25aa980-43c0-11eb-865c-ec87858a37b0.jpg)
+
 ***
 
 ### Resultados
+
+En esta sección, se muestran los resultados de usar la herramienta sobre el mamógrafo. Por ejemplo, la balanza mostrará la fuerza de compresión que se mide.
+
+![Resultados](https://user-images.githubusercontent.com/22508602/102827911-39f4e800-43c2-11eb-8b7c-3eef76e60d50.png)
+
+El botón **Hoja de Resultado** muestra la plantilla de resultados que se debe llenar con los resultados de la prueba.
