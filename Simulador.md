@@ -79,4 +79,10 @@ En esta sección, se muestran los resultados de usar la herramienta sobre el mam
 
 ![Resultados](https://user-images.githubusercontent.com/22508602/102827911-39f4e800-43c2-11eb-8b7c-3eef76e60d50.png)
 
-El botón **Hoja de Resultado** muestra la plantilla de resultados que se debe llenar con los resultados de la prueba.
+El botón **Hoja de Resultado** muestra la plantilla de resultados que se debe llenar con los resultados de la prueba. Se puede leer más en profundidad de esta [aquí](Planilla-de-resultados)
+
+![Planilla Resultados](https://user-images.githubusercontent.com/22508602/102828519-b805be80-43c3-11eb-82b2-620f2462b461.jpg)
+
+***
+
+###  Vista de arriba del mesón
