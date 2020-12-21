@@ -9,6 +9,7 @@ Hacer paginas (propuestas)
 - [Elementos del simulador](Simulador) *Mencionar aquí las interfaces, botones y demás*
 - [Instalación Servidor - Deploy]()
 - [lang/en/mamografsim.php]()
+
 Paginas que no estan en la barra lateral
 - [Instalación Ambiente de Desarrollo](Instalacion---Ambiente-de-Desarrollo)
 - [pyKerma](pyKerma)
