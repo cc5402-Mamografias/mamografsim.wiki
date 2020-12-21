@@ -15,17 +15,22 @@
 - [maquina.js](maquina.js)
 - [herramientas.js](herramientas.js)
 - [habitacion.js (P) ](herramientas.js)
-- [pedal.js]()
+- [pedal.js](pedal.js)
 - [utils.js](utils.js)
 - [vista.js](vista.js)
 - [valor-errores.js](valor-errores.js)
 - [control-panel.js](control-panel.js)
-- [lang\en\mamografsim.php](lang\en\mamografsim.php)
+- [panel-resultados.js](panel-resultados.js)
+- [botones-pasos.js](botones-pasos.js)
+- [visor-imagen.js](visor-imagen.js)
+- [vista-top-down.js](visor-imagen.js)
+- [drag-drop-receptor.js](visor-imagen.js)
 
 #### Plantillas:
-- [panel-resultados.js](panel-resultados.js)
 - [plantillas.js](plantillas.js)
-- [plantilla-rendimiento.js](plantilla-rendimiento.js)
+- [plantilla-compresion.js (P) ](plantilla-compresion.js)
+- [plantilla-imagen.js (P) ](plantilla-imagen.js)
+- [plantilla-rendimiento.js (P)](plantilla-rendimiento.js)
 
 ### Otros
 - [Bugs conocidos y cambios propuestos](Bugs-conocidos-y-cambios-propuestos)
