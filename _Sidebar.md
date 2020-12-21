@@ -1,5 +1,6 @@
-### [Crear pruebas](Crear%20pruebas)
+### [Crear pruebas](Crear-pruebas)
 - [Agregar prueba a la base de datos.](Agregar-prueba-a-la-base-de-datos)
+- [Agregar prueba al formulario](Agregar-prueba-al-formulario)
 ### Archivos
 - [main.js](main.js)
 - [maquina.js](maquina.js)
