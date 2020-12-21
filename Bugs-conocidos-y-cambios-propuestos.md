@@ -2,5 +2,5 @@
 
 - Refactorizar la clase [Pedal](pedal.js)
 - [Cambios estéticos](Cambios%20estéticos)
-- [Edición de funcionalidades](Edición%20de%20funcionalidades) para mejorar usabilidad
+- [Cambio en Panel de Control](Cambio%20en%20panel%20de%20control) para mejorar usabilidad
 - Propuesta de [Nuevas features](Features%20propuestas)
