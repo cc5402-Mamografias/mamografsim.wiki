@@ -6,7 +6,7 @@
 
 ### Arquitectura
 - [mamografsim (moodle-plugin)](mamografsim-(moodle-plugin))
-- [Simulador (JS)](simulador-js)
+- [Simulador (JS)](Simulador-(JS))
 - [pyKerma](pyKerma)
 
 ### [Crear pruebas](Crear-pruebas)
