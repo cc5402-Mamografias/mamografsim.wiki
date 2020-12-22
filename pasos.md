@@ -12,15 +12,16 @@ Poseen un título en un div con clases 'titulo-panel' y 'titulo-seccion'. Por ej
 Todos los pasos van en una lista html de clase 'pasos-lista', luego cada paso corresponde a un elemento de la lista con clase paso, además el primer elemento debe tener clase paso-activo.
 
 
-`<ul class="pasos-lista">
+``
+<ul class="pasos-lista">
   <li class="paso paso-activo">
       Primer Paso
   </li>
   <li class="paso">
       Segundo y último paso
   </li>
-  </ul>
-`
+</ul>
+``
 
 Finalmente hay un div que se rellena con los botones de pasos.
 
