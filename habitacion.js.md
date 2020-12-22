@@ -15,14 +15,14 @@ Este método instancia la habitación y setea sus atributos, recibe como paráme
 
 Este método se utiliza para actualizar el estado de la herramienta. 
 
-*USO* Notar que este método es llamado por el loop principal en el módulo Main, cuando se actualiza todo el sistema en una llamada al método actualizar. 
+**USO** Notar que este método es llamado por el loop principal en el módulo Main, cuando se actualiza todo el sistema en una llamada al método actualizar. 
 
 
 ### Método setHerramienta(herram)
 
 Este método se utiliza para setear la herramienta contenida en la habitación, recibe como parámetro la herramienta a utilizar ([Termómetro](herramientas.js#clase-termometro) o [Barómetro](herramientas.js#clase-barometro)) También se utiliza para deseleccionar la herramienta seleccionada actualmente. 
 
-*USO* Este método está atado a los botones para seleccionar las herramientas.
+**USO** Este método está atado a los botones para seleccionar las herramientas.
 
 ### Método dibujar(ctx)
 
