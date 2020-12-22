@@ -35,7 +35,7 @@
 - [interfaces.html(P)](interfaces.html)
 - [pasos_prueba_XXXX.html(P)](plantilla-imagen.js)
 - [plantilla_prueba_XXXX.html(P)](plantilla-rendimiento.js)
-- [visor_imagen.html](visor_imagen.html(P))
+- [visor_imagen.html (P)](visor_imagen.html)
 
 ### Otros
 - [Bugs conocidos y cambios propuestos](Bugs-conocidos-y-cambios-propuestos)
