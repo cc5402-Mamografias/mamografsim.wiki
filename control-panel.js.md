@@ -1,6 +1,6 @@
 ## Descripción General:
 
-Archivo encargado de manejar las interacciones con el panel de control. Se llama mediante *js_call_amd* de *php* justo despues de realizar el llamado al *init()* de [main](https://github.com/cc5402-Mamografias/mamografsim/wiki/main.js)
+Archivo encargado de manejar las interacciones con el panel de control. Se llama mediante *js_call_amd* de **php** justo despues de realizar el llamado al *init()* de [main](https://github.com/cc5402-Mamografias/mamografsim/wiki/main.js)
 Si se hace algún cambio en los parámetros de disparo, se actualiza el [mamógrafo](https://github.com/cc5402-Mamografias/mamografsim/wiki/maquina.js) con los valores correspondientes.
 
 Está compuesto por las siguientes funciones:
