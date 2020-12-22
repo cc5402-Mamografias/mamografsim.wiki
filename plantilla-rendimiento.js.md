@@ -10,10 +10,10 @@ Actualiza los valores que se calculan automáticamente al editar o ingresar un v
 ### calcularFunciones(selectedObject): 
 Calcula y muestra los valores para promedio, desviación estándar, repetibilidad y rendimiento al ingresar o editar una nueva lectura. También actualiza los valores de linealidad (L1 y L2) y rendimiento normalizado en la plantilla.
 
-###linealidad(r1,r2): 
+### linealidad(r1,r2): 
 Calcula la linealidad de dos rendimientos (r1 y r2).
 
-###rendimientoNormalizado(r1,r2,r3): 
+### rendimientoNormalizado(r1,r2,r3): 
 Calcula el rendimiento normalizado, dados tres valores de rendimiento (r2, r2 y r3).
 
 ## Fórmulas
