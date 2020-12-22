@@ -5,6 +5,7 @@
 - [Deploy (P)](Instalacion---Deploy)
 
 ### Arquitectura
+- [mamografsim](mamografsim)
 - [pyKerma](pyKerma)
 
 ### [Crear pruebas](Crear-pruebas)
