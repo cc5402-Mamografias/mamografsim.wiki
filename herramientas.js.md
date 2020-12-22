@@ -23,14 +23,20 @@ Entrega la altura que ocupa la herramienta en el mamógrafo.
 Representa la ausencia de herramienta en el mamógrafo.
 
 ## Clase Balanza
+Representa a la herramienta balanza y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**.
+
 
 ## Clase Toalla
+Representa a la herramienta toalla y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**.
 
 ## Clase Slab_20mm
+Representa a la herramienta Slabs de 20mm y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**.
 
 ## Clase Slab_45mm
+Representa a la herramienta Slabs de 45mm y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**.
 
 ## Clase Slab_70mm
+Representa a la herramienta Slabs de 70mm y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**.
 
 ## Clase DetectRad
 
