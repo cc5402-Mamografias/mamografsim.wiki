@@ -5,7 +5,6 @@ Hacer paginas (links muertos)
 
 Hacer paginas (propuestas)
 - [Arquitectura del simulador](Arquitectura)
-- [Agregar herramienta](Agregar-herramienta)
 - [Agregar pasos de la prueba](Agregar-pasos-de-la-prueba)
 - [Agregar plantilla de resultados](Agregar-plantilla-de-resultados)
 - [Instalación Servidor - Deploy]()
