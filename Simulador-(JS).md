@@ -8,6 +8,8 @@ Para entender el funcionamiento del código dividimos los módulos en 4 seccione
 - Módulos Auxiliares. 
 
 
+A continuación se muestra un diagrama de los diferentes módulos y sus interaccioens (imports).
+
 ![Diagrama General](https://user-images.githubusercontent.com/22508602/102940796-e51fa300-448f-11eb-896c-a7e59c3618f8.png)
 
 ### Módulo Main
@@ -23,25 +25,23 @@ Para una descripción detallada ver la documentación del módulo y sus métodos
 ### Componentes Core.
 
 Consideramos componentes core a componentes que simulan un aspecto físico de un mamógrafo. Estos corresponde a: 
-
--  (maquina.js)[maquina.js]: Simula el mamógrafo propiamente tal.
--  (habitacion.js)[habitacion.js]: Simula la habitación en la que se encuentra el mamógrafo. 
--  (herramientas.js)[herramientas.js]: Simula las diferentes herramientas utilizadas en control de calidad. 
--  (pedal.js)[pedal.js]: Simula los pedales del mamógrafo.
+-  [maquina.js](maquina.js): Simula el mamógrafo propiamente tal.
+-  [habitacion.js](habitacion.js): Simula la habitación en la que se encuentra el mamógrafo. 
+-  [herramientas.js](herramientas.js): Simula las diferentes herramientas utilizadas en control de calidad. 
+-  [pedal.js](pedal.js): Simula los pedales del mamógrafo.
 
 ### Componentes de Interfaz / Layout.
 
 Consideramos componentes de interfaz a los componentes que interactúan con el usuario y/o manejan interfaces auxiliares a la vista principal. Estos módulos corresponden a: 
 
-
-- (botones-pasos.js)[botones-pasos.js]
-- (control-panel.js)[control-panel.js]
-- (drag-drop-receptor.js)[drag-drop-receptor)[drag-drop-receptor.js]
-- (panel-resultados.js)[panel-resultados.js]
-- (plantillas.js)[plantillas.js]
-- (visor-imagen.js)[visor-imagen.js]
-- (vista-top-down.js)[vista-top-down.js]
-- (vista.js)[vista.js]
+- [botones-pasos.js](botones-pasos.js)
+- [control-panel.js](control-panel.js)
+- [drag-drop-receptor](s)[drag-drop-receptor)[drag-drop-receptor.js)
+- [panel-resultados.js](panel-resultados.js)
+- [plantillas.js)](lantillas.js)
+- [visor-imagen.js](visor-imagen.js)
+- [vista-top-down](s)[vista-top-down.js)
+- [vista.js)](vista.js)
 
 
 ### Componentes Auxiliares. 
