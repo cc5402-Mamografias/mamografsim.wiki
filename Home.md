@@ -11,8 +11,6 @@ Hacer paginas (propuestas)
 - [lang/en/mamografsim.php](lang-en-mamografsim.php)
 
 Paginas que no estan en la barra lateral
-- [Instalación Ambiente de Desarrollo](Instalacion---Ambiente-de-Desarrollo)
-- [pyKerma](pyKerma)
 
 - Lista de Componentes faltantes: 
   - drag-drop-receptor.js
