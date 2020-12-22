@@ -4,7 +4,7 @@ Este módulo contiene la clase Habitacion que se utiliza para modelar la habitac
 [Termómetro](herramientas.js#clase-termometro) y [Barómetro](herramientas.js#clase-barometro) (una a la vez).
 
 
-## Clase-Habitacion
+## Clase Habitacion
 
 ### Método constructor(presion, temperatura)
 
