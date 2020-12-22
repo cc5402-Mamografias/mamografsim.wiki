@@ -22,14 +22,32 @@ Entrega la altura que ocupa la herramienta en el mamógrafo.
 ## Clase BaseNula
 Representa la ausencia de herramienta en el mamógrafo.
 
-## Clase Fantoma
+## Clase Balanza
 
-Representa a un Fantoma con objeto de contraste para realizar la prueba de imagen.
+## Clase Toalla
 
-En actualizar, si se está tomando una mamografía, se realiza un request a [pyKerma](pyKerma) para obtener una imagen del objeto de contraste. El request se hace a la dirección que indica la variable `pykerma_server`.
+## Clase Slab_20mm
+
+## Clase Slab_45mm
+
+## Clase Slab_70mm
 
 ## Clase DetectRad
 
 Detector de radiación para la prueba de rendimiento y linealidad.
 
 En actualizar, si se está tomando una mamografía, se realiza un request a [pyKerma](pyKerma) para obtener el valor del kerma en el aire. El request se hace a la dirección que indica la variable `pykerma_server`.
+
+## Clase Termometro
+
+
+## Clase Barometro
+
+
+## Clase Fantoma
+
+Representa a un Fantoma con objeto de contraste para realizar la prueba de imagen.
+
+En actualizar, si se está tomando una mamografía, se realiza un request a [pyKerma](pyKerma) para obtener una imagen del objeto de contraste. El request se hace a la dirección que indica la variable `pykerma_server`.
+
+
