@@ -10,6 +10,7 @@
 ### [Crear pruebas](Crear-pruebas)
 - [Agregar prueba a la base de datos.](Agregar-prueba-a-la-base-de-datos)
 - [Agregar prueba al formulario](Agregar-prueba-al-formulario)
+- [Agregar herramienta](Agregar-herramienta) (Opcional)
 
 ### Módulos
 - [main.js (M)](main.js)
