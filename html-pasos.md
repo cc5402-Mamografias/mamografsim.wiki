@@ -29,3 +29,8 @@ Finalmente hay un div que se rellena con los botones de pasos.
 ```
 <div class="pasos-botones"></div>
 ```
+
+
+### botones-pasos.js
+
+Esta interfaz es controlada con [botones-pasos.js](botones-pasos.js)
