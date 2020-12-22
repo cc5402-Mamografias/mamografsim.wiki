@@ -1,4 +1,6 @@
-Archivo encargado de dibujar los elementos del mamógrafo en el simulador.
+## Descripción General
+
+Módulo encargado de dibujar los elementos del mamógrafo en el canvas del simulador.
 
 ## __Función drawHab(ctx, herram)__
 
