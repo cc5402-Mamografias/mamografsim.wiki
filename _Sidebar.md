@@ -38,8 +38,8 @@
 
 #### HTML: 
 - [interfaces.html](interfaces.html)
-- [/pasos/](html-pasos-)
-- [plantilla_prueba_*.html(P)](plantilla_prueba_*.html)
+- [/pasos/*.html](html-pasos-)
+- [/plantillas/*.html](plantilla_prueba_*.html)
 
 
 ### Otros
