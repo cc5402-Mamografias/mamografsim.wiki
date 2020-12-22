@@ -25,7 +25,7 @@
 - [botones-pasos.js](botones-pasos.js)
 - [visor-imagen.js](visor-imagen.js)
 - [vista-top-down.js](vista-top-down.js)
-- [drag-drop-receptor.js (P)](drag-drop-receptor.js)
+- [drag-drop-receptor.js](drag-drop-receptor.js)
 
 #### Plantillas:
 - [plantillas.js](plantillas.js)
