@@ -23,6 +23,8 @@ Además, existen botones que abren otras interfaces y/o no corresponden a las se
 
 ***
 
+## __Secciones__
+
 ### Pasos de la prueba
 
 Esta sección describe los pasos que debe seguir el usuario para completar la prueba. Notar que estos pasos están adaptados al simulador respecto a los pasos originales que un/una profesional debe seguir en un contexto real.
@@ -30,8 +32,6 @@ Esta sección describe los pasos que debe seguir el usuario para completar la pr
 Bajo el texto, se encuentran dos botones que permiten avanzar y retroceder en los pasos libremente. Además, permite realizar *scroll* para bajar o subir dentro de la sección si es que el texto que describe el paso es muy extenso.
 
 ![Pasos de la Prueba](https://user-images.githubusercontent.com/21973732/102796556-37c46680-438d-11eb-9c59-230d5317780f.png)
-
-***
 
 ### Panel de Control del Mamógrafo
 
@@ -46,8 +46,6 @@ Desglosando los parámetros de la imagen en orden:
 - **Mode**: Determina el modo o configuración del disparo. Actualmente, no tienen mayor funcionalidad, salvo el modo *Auto Time* que deshabilita el input de **mAs** y le asigna un valor por defecto.
 - **Filter y Anode**: Permite seleccionar el filtro y ánodo a usar. Importante para el cálculo del kerma en la prueba de Rendimiento.
 
-***
-
 ### Vista del Mamógrafo
 
 Está vista muestra el mamógrafo en su estado actual. Si hay alguna herramienta en uso, esta se muestra aquí. En el visor de la máquina se puede observar la fuerza ejercida y la altura del compresor. Estos valores son los medidos por el equipo y no son necesariamente los valores reales.
@@ -59,8 +57,6 @@ Hay dos elementos que son interactivos en la vista: los pedales que se ven en la
 ![Perillas](https://user-images.githubusercontent.com/22508602/102816611-17a49f80-43ad-11eb-8c5d-74f2a42f0682.png)
 
 Ambos sirven para subir o bajar el compresor. Los pedales corresponden al movimiento automático y las perillas al movimiento manual.
-
-***
 
 ### Herramientas
 
@@ -75,7 +71,6 @@ El botón **Ver más herramientas** abre una interfaz de herramientas expandida,
 Notar que algunas herramientas requieren ser posicionadas de manera particular; estas, modificarán la vista del mamógrafo, incluyendo un botón adicional con nombre "Ver Mesa" que permitirá posicionar la herramienta de forma adecuada en otra [interfaz](#Vista-Superior-Receptor-de-Mama). 
 
 ![Botón Ver Mesa](https://user-images.githubusercontent.com/21973732/102896330-f8f1e780-4444-11eb-9eaa-1c0998b10bcb.jpg)
-***
 
 ### Resultados
 
@@ -88,6 +83,8 @@ El botón **Hoja de Resultados** muestra la plantilla de resultados que se debe 
 ![Plantilla Resultados](https://user-images.githubusercontent.com/22508602/102828519-b805be80-43c3-11eb-82b2-620f2462b461.jpg)
 
 ***
+
+## __Vistas contextuales__
 
 ###  Vista Superior Receptor de Mama
 
