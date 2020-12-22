@@ -11,8 +11,11 @@ La prueba aparece en el seleccionador de pruebas al usar el simulador si esta fu
 
 
 Me estoy ordenando, no editar esta pagina porfa
+
 [Agregar herramientas necesarias](Agregar-herramienta) (Opcional)
+
 [Agregar pasos de la prueba](Agregar-pasos-de-la-prueba)
+
 [Agregar plantilla de resultados](Agregar-plantilla-de-resultados)
 
 
