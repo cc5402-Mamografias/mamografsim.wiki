@@ -40,7 +40,7 @@ Consideramos componentes de interfaz a los componentes que interactúan con el u
 - [panel-resultados.js](panel-resultados.js)
 - [plantillas.js)](lantillas.js)
 - [visor-imagen.js](visor-imagen.js)
-- [vista-top-down](s)[vista-top-down.js)
+- [vista-top-down](vista-top-down.js)
 - [vista.js)](vista.js)
 
 
