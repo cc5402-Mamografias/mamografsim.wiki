@@ -28,6 +28,7 @@
 - [drag-drop-receptor.js](drag-drop-receptor.js)
 
 #### Plantillas:
+- [Descripción general](Plantilla-de-resultados)
 - [plantillas.js](plantillas.js)
 - [plantilla-imagen.js](plantilla-imagen.js)
 - [plantilla-rendimiento.js](plantilla-rendimiento.js)
