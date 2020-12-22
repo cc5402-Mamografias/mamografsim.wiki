@@ -1,8 +1,8 @@
 Archivo encargado de dibujar los elementos del mamógrafo en el simulador.
 
-## __Función drawHab(ctx)__
+## __Función drawHab(ctx, herram)__
 
-Esta función se encarga de dibujar la habitación en el canvas. Recibe como parámetro el contexto del canvas a dibujar y la herramienta activa en la habitación. La habitación es un fondo blanco, corresponde dibujar las herramientas que contiene la habitación.  
+Esta función se encarga de dibujar la habitación en el canvas. Recibe como parámetro el contexto del canvas a dibujar y la herramienta activa en la habitación. La habitación es un fondo blanco, corresponde por lo que corresponde únicamente dibujar las herramientas que contiene la habitación.  
 
 ## __Función drawMam__
 
