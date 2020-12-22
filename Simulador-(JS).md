@@ -7,6 +7,9 @@ Para entender el funcionamiento del código dividimos los módulos en 4 seccione
 - Módulos de interfaz/layout: Corresponden a módulos de creación y manejo de interfaces, manejan eventos e interacción con el usuario. 
 - Módulos Auxiliares. 
 
+
+![Diagrama General](https://user-images.githubusercontent.com/22508602/102940796-e51fa300-448f-11eb-896c-a7e59c3618f8.png)
+
 ### Módulo Main
 
 El módulo main.js es el módulo principal, este es invocado al ingresar a una instancia del simulador, se encarga de inicializar todos los módulos, conectarlos y de manejar el flujo de control del simulador. 
