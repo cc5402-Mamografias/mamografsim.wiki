@@ -1,5 +1,5 @@
 ## Descripción General
-Archivo con las clases que representan las distintas herramientas que se pueden utilizar en el mamógrafo. A continuación se detallan algunas clases que merecen mención.
+Archivo con las clases que representan las distintas herramientas que se pueden utilizar en el mamógrafo.
 
 ## Clase AbstractTool
 Es la base para el resto de herramientas (clases que se describen en este archivo) y define los métodos que estas poseen. La interfaz definida por esta clase se detalla a continuación.
