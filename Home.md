@@ -4,7 +4,6 @@ Hacer paginas (links muertos)
 - [Plantilla de resultados](Plantilla-de-resultados)
 
 Hacer paginas (propuestas)
-- [Bugs conocidos y cambios propuestos](Bugs%20conocidos%20y%20cambios%20propuestos)
 - [Arquitectura del simulador](Arquitectura)
 - [Elementos del simulador](Simulador) *Mencionar aquí las interfaces, botones y demás*
 - [Instalación Servidor - Deploy]()
