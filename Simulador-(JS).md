@@ -2,10 +2,10 @@ En esta página se explica el funcionamiento general del simulador (en cuanto a 
 
 Para entender el funcionamiento del código dividimos los módulos en 4 secciones principales.
 
-- *El módulo principal* corresponde a un único módulo JS main.js. Este módulo inicializa el simulador completo, conecta todos los módulos y se encarga de controlar el flujo de acciones.
-- *Módulos core:* Corresponden a los módulos que simulan alguna componente física del simulador.
-- *Módulos de interfaz/layout:* Corresponden a módulos de creación y manejo de interfaces, manejan eventos e interacción con el usuario. 
-- *Módulos Auxiliares.* 
+- **El módulo principal** corresponde a un único módulo JS main.js. Este módulo inicializa el simulador completo, conecta todos los módulos y se encarga de controlar el flujo de acciones.
+- **Módulos core:** Corresponden a los módulos que simulan alguna componente física del simulador.
+- **Módulos de interfaz/layout:** Corresponden a módulos de creación y manejo de interfaces, manejan eventos e interacción con el usuario. 
+- **Módulos Auxiliares.** 
 
 
 A continuación se muestra un diagrama de los diferentes módulos y sus interacciones (imports).
