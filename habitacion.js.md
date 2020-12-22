@@ -32,6 +32,7 @@ Este método ejecuta el proceso de dibujar la habitación. Invoca la función [d
 ### Método getHerramienta()
 Retorna la herramienta activa de la habitación. 
 
-## Uso
+
+## Uso de este Módulo:
 
 Este módulo es instanciado en el constructor del módulo main, en este se crea una habitación y se fijan los callbacks para utilizar las herramientas. El loop principal es el encargado de actualizar este módulo, cada vez que se invoca la función actualizar. 
