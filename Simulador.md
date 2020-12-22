@@ -19,6 +19,7 @@ Además, existen botones que abren otras interfaces y/o no corresponden a las se
 - **Volver**: Regresar a la selección de pruebas.
 - **Ver más Herramientas**: Despliega el conjunto completo de herramientas disponibles.
 - **Hoja de Resultados**: Abrir la plantilla para ingresar los resultados obtenidos.
+- [**Vista Superior Receptor de Mama**](#Vista-Superior-Receptor-de-Mama): Permite posicionar ciertas herramientas sobre el plato receptor.
 
 ***
 
@@ -71,18 +72,33 @@ El botón **Ver más herramientas** abre una interfaz de herramientas expandida,
 
 ![Herramientas expandidas](https://user-images.githubusercontent.com/22508602/102827092-b25aa980-43c0-11eb-865c-ec87858a37b0.jpg)
 
+Notar que algunas herramientas requieren ser posicionadas de manera particular; estas, modificarán la vista del mamógrafo, incluyendo un botón adicional con nombre "Ver Mesa" que permitirá posicionar la herramienta de forma adecuada en otra [interfaz](#Vista-Superior-Receptor-de-Mama). 
+
+![Botón Ver Mesa](https://user-images.githubusercontent.com/21973732/102896330-f8f1e780-4444-11eb-9eaa-1c0998b10bcb.jpg)
 ***
 
 ### Resultados
 
-En esta sección, se muestran los resultados de usar la herramienta sobre el mamógrafo. Por ejemplo, la balanza mostrará la fuerza de compresión que se mide.
+En esta sección se muestran los resultados de las distintas interacciones del mamógrafo y sus herramientas Por ejemplo, la balanza mostrará la fuerza de compresión que se mide.
 
 ![Resultados](https://user-images.githubusercontent.com/22508602/102827911-39f4e800-43c2-11eb-8b7c-3eef76e60d50.png)
 
-El botón **Hoja de Resultado** muestra la plantilla de resultados que se debe llenar con los resultados de la prueba. Se puede leer más en profundidad de esta [aquí](Plantilla-de-resultados)
+El botón **Hoja de Resultados** muestra la plantilla de resultados que se debe rellenar con los valores obtenidos al ir realizando la prueba. Se puede leer más en profundidad sobre esta [aquí](Plantilla-de-resultados)
 
 ![Plantilla Resultados](https://user-images.githubusercontent.com/22508602/102828519-b805be80-43c3-11eb-82b2-620f2462b461.jpg)
 
 ***
 
-###  Vista de arriba del mesón
+###  Vista Superior Receptor de Mama
+
+Esta interfaz solo se encuentra disponible para ciertas interacciones de herramientas-mamógrafo. Aquí, el usuario debe arrastrar el objeto dispuesto al costado derecho, a alguna de las posiciones delimitadas.
+
+![Vista top fantoma](https://user-images.githubusercontent.com/21973732/102897403-b29d8800-4446-11eb-9c2b-c588ceba264d.png)
+
+![Vista top detector](https://user-images.githubusercontent.com/21973732/102897451-c6e18500-4446-11eb-884d-bcdb8fbb262f.png)
+
+La herramienta solo se puede usar correctamente si la posición escogida es la correcta, según los pasos indicados en la sección de Pasos de la prueba. Esto puede comprobarse presionando el botón "Verificar Posición".
+
+![correcta](https://user-images.githubusercontent.com/21973732/102899462-abc44480-4449-11eb-8874-99d27a4e5862.png)
+
+![incorrecta](https://user-images.githubusercontent.com/21973732/102899500-c26a9b80-4449-11eb-9575-57d6dac2dc03.png)
