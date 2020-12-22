@@ -38,7 +38,7 @@
 
 #### HTML: 
 - [interfaces.html](interfaces.html)
-- [pasos_prueba_*.html(P)](pasos_prueba_*.html)
+- [/pasos/](html-pasos-)
 - [plantilla_prueba_*.html(P)](plantilla_prueba_*.html)
 
 
