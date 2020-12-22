@@ -14,5 +14,3 @@ Paginas que no estan en la barra lateral
 - Lista de Componentes faltantes: 
   - drag-drop-receptor.js
   - habitacion.js
-
-  - vista-top-down.js
