@@ -12,7 +12,7 @@
 - [Agregar prueba al formulario](Agregar-prueba-al-formulario)
 
 ### Módulos
-- [main.js](main.js)
+- [main.js (M)](main.js)
 - [maquina.js](maquina.js)
 - [herramientas.js](herramientas.js)
 - [habitacion.js (P) ](habitacion.js)
