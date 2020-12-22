@@ -9,7 +9,7 @@ La prueba aparece en el seleccionador de pruebas al usar el simulador si esta fu
 2. [Agregar prueba al formulario](Agregar-prueba-al-formulario)
 3. [Agregar herramientas necesarias](Agregar-herramienta) (Opcional)
 4. [Agregar pasos de la prueba](Agregar-pasos-de-la-prueba)
-5. [Agregar plantilla de resultados](Agregar plantilla de resultados)
+5. [Agregar plantilla de resultados](Agregar-plantilla-de-resultados)
 
 
 
