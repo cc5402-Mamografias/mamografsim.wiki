@@ -2,7 +2,7 @@
 
 ### Instalación
 - [Ambiente de Desarrollo](Instalacion---Ambiente-de-Desarrollo)
-- [Deploy]()
+- [Deploy (P)](Instalacion---Deploy)
 
 ### Arquitectura
 
