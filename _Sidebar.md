@@ -38,7 +38,7 @@
 - [interfaces.html](interfaces.html)
 - [pasos_prueba_*.html(P)](pasos_prueba_*.html)
 - [plantilla_prueba_*.html(P)](plantilla_prueba_*.html)
-- [visor_imagen.html (P)](visor_imagen.html)
+
 
 ### Otros
 - [lang/en/mamografsim.php (M)](lang\en\mamografsim.php)
