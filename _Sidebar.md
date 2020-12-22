@@ -32,10 +32,10 @@
 - [plantilla-rendimiento.js](plantilla-rendimiento.js)
 
 #### HTML: 
-- [interfaces.html](interfaces.html)
-- [pasos_prueba_XXXX.html](plantilla-imagen.js)
-- [plantilla_prueba_XXXX.html](plantilla-rendimiento.js)
-- [visor_imagen.html](visor_imagen.html)
+- [interfaces.html(P)](interfaces.html)
+- [pasos_prueba_XXXX.html(P)](plantilla-imagen.js)
+- [plantilla_prueba_XXXX.html(P)](plantilla-rendimiento.js)
+- [visor_imagen.html](visor_imagen.html(P))
 
 ### Otros
 - [Bugs conocidos y cambios propuestos](Bugs-conocidos-y-cambios-propuestos)
