@@ -5,7 +5,7 @@
 - [Deploy (P)](Instalacion---Deploy)
 
 ### Arquitectura
-- [mamografsim](mamografsim)
+- [mamografsim](mamografsim-(moodle-plugin))
 - [pyKerma](pyKerma)
 
 ### [Crear pruebas](Crear-pruebas)
