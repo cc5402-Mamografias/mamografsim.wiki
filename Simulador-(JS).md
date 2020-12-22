@@ -8,7 +8,7 @@ Para entender el funcionamiento del código dividimos los módulos en 4 seccione
 - Módulos Auxiliares. 
 
 
-A continuación se muestra un diagrama de los diferentes módulos y sus interaccioens (imports).
+A continuación se muestra un diagrama de los diferentes módulos y sus interacciones (imports).
 
 ![Diagrama General](https://user-images.githubusercontent.com/22508602/102940796-e51fa300-448f-11eb-896c-a7e59c3618f8.png)
 
