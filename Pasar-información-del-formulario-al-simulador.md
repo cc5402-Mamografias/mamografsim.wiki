@@ -13,3 +13,15 @@ Además este archivo se encarga de inicializar los archivos js necesarios. Esto 
 La información que se debe pasar de forma obligatoria es si la prueba fue seleccionada en el formulario o no y el label de la prueba.
 ![pruebas](https://user-images.githubusercontent.com/30818940/102931780-c44e5200-447d-11eb-8669-af496da995b7.png)
 
+Como se muestra en la imagen, la forma de hacer esto es primero guardando la información en variables.
+
+Si la prueba fue seleccionada se obtiene de la siguiente forma:
+
+`$nombre_de_la_prueba = $moduleinstance->nombre_de_la_prueba;`
+
+El label de la prueba se obtiene de la siguiente forma:
+
+`$nombre_de_la_prueba_label = $moduleinstance->nombre_de_la_prueba_label;`
+
+De la misma forma, se puede obtener información extra sobre la prueba que se haya agregado al formulario. Por ejemplo, para obtener los errores de las pruebas:
+
