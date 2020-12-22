@@ -23,8 +23,8 @@
 - [panel-resultados.js (M)](panel-resultados.js)
 - [botones-pasos.js](botones-pasos.js)
 - [visor-imagen.js](visor-imagen.js)
-- [vista-top-down.js (P)](vista-top-down.js)
-- [drag-drop-receptor.js (P)](drag-drop-receptor.js)
+- [vista-top-down.js](visor-imagen.js)
+- [drag-drop-receptor.js](visor-imagen.js)
 
 #### Plantillas:
 - [plantillas.js](plantillas.js)
