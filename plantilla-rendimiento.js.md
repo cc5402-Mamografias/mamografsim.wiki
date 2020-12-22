@@ -8,7 +8,7 @@ Archivo con funciones que se ejecutan al utilizar la plantilla de resultados de 
 Actualiza los valores que se calculan automáticamente (rendimiento y linealidad) al editar o ingresar un valor de mAs utilizado en la planilla de resultados de la prueba de rendimiento.
 
 ### calcularFunciones(selectedObject): 
-Calcula y muestra los valores para promedio, desviación estándar, repetibilidad y rendimiento al ingresar o editar una nueva lectura. También actualiza los valores de linealidad (L1 y L2) y rendimiento normalizado en la plantilla.
+Calcula y muestra los valores para promedio, desviación estándar, repetibilidad y rendimiento al ingresar o editar una nueva lectura. También actualiza los valores de linealidad (L1 y L2) y rendimiento normalizado en la plantilla de resultados de la prueba de compresión.
 
 ### linealidad(r1,r2): 
 Calcula la linealidad de dos rendimientos (r1 y r2).
