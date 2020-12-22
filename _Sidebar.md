@@ -21,7 +21,7 @@
 - [vista.js](vista.js)
 - [valor-errores.js](valor-errores.js)
 - [control-panel.js](control-panel.js)
-- [panel-resultados.js (M)](panel-resultados.js)
+- [panel-resultados.js](panel-resultados.js)
 - [botones-pasos.js](botones-pasos.js)
 - [visor-imagen.js](visor-imagen.js)
 - [vista-top-down.js](vista-top-down.js)
