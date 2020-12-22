@@ -51,4 +51,4 @@ Consideramos componentes de interfaz a los componentes que interactúan con el u
 
 ### Nota: 
 
-Hay algunos refactor deseables que no se alcanzaron a aplicar, revisar en [Link a Refactor]
+Hay algunos refactor deseables que no se alcanzaron a aplicar, revisar en [Cambios propuestos](Bugs-conocidos-y-cambios-propuestos)
