@@ -1,6 +1,6 @@
 ## Descripción General
 
-Archivo con las clases que representan a las diferentes plantillas existentes (una por prueba). El objetivo principal de estas clases es poder configurar el feedback que se le entregará al usuario dependiendo de lo que ingrese en la plantilla de resultados.
+Archivo con las clases que representan a las diferentes plantillas existentes (una por prueba). El objetivo principal de estas clases es poder configurar la retroalimentación que se le entregará al usuario dependiendo de lo que ingrese en la plantilla de resultados. Se instancian las clases de este archivo en [main.js](main.js) y se llama al método `setFeedback()` correspondiente a cada prueba, cuando se selecciona una prueba en el menú principal.
 
 ## Clase PlantillaAbstracta:
 
