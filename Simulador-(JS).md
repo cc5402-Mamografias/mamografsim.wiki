@@ -34,21 +34,19 @@ Consideramos componentes core a componentes que simulan un aspecto físico de un
 
 Consideramos componentes de interfaz a los componentes que interactúan con el usuario y/o manejan interfaces auxiliares a la vista principal. Estos módulos corresponden a: 
 
-- [botones-pasos.js](botones-pasos.js)
-- [control-panel.js](control-panel.js)
-- [drag-drop-receptor](s)[drag-drop-receptor)[drag-drop-receptor.js)
-- [panel-resultados.js](panel-resultados.js)
-- [plantillas.js)](lantillas.js)
-- [visor-imagen.js](visor-imagen.js)
-- [vista-top-down](vista-top-down.js)
-- [vista.js)](vista.js)
+- [botones-pasos.js](botones-pasos.js): Funciones para controlar el panel de pasos.
+- [control-panel.js](control-panel.js): Funciones para controlar el panel de control
+- [drag-drop-receptor](s)[drag-drop-receptor)(drag-drop-receptor.js): Funciones para el drag and drop en la vista top-down
+- [panel-resultados.js](panel-resultados.js): Funciones para controlar el panel de resultados.
+- [plantillas.js)](plantillas.js): Funciones para controlar las plantillas. 
+- [visor-imagen.js](visor-imagen.js): Controla el visualizar una imagen tomada por el mamógrafo. 
+- [vista-top-down](vista-top-down.js): Controla la vista desde arriba del plato del mamógrafo.
+- [vista.js](vista.js): Funciones para dibujar la interfaz en el canvas.
 
 
 ### Componentes Auxiliares. 
-
-- [valor-errores.js](valor-errores.js)
+- [valor-errores.js](valor-errores.js): Conecta los errores fijados para la instancia del simulador. 
 - [utils.js](utils.js)
-
 
 
 ### Nota: 
