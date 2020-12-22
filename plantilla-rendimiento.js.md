@@ -5,7 +5,7 @@ Archivo con funciones que se ejecutan al utilizar la plantilla de resultados de 
 ## Funciones definidas 
 
 ### actualizarFunciones(selectedObject): 
-Actualiza los valores que se calculan automáticamente al editar o ingresar un valor de mAs utilizado.
+Actualiza los valores que se calculan automáticamente (rendimiento y linealidad) al editar o ingresar un valor de mAs utilizado en la planilla de resultados de la prueba de rendimiento.
 
 ### calcularFunciones(selectedObject): 
 Calcula y muestra los valores para promedio, desviación estándar, repetibilidad y rendimiento al ingresar o editar una nueva lectura. También actualiza los valores de linealidad (L1 y L2) y rendimiento normalizado en la plantilla.
