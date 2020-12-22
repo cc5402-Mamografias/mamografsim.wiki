@@ -16,7 +16,7 @@
 - [main.js (M)](main.js)
 - [maquina.js](maquina.js)
 - [herramientas.js (M)](herramientas.js)
-- [habitacion.js (P) ](habitacion.js)
+- [habitacion.js](habitacion.js)
 - [pedal.js](pedal.js)
 - [utils.js](utils.js)
 - [vista.js](vista.js)
