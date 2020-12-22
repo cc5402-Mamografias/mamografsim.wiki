@@ -2,7 +2,7 @@
 
 Archivo con funciones que se ejecutan al utilizar la plantilla de resultados de la prueba **Rendimiento: Repetibilidad y Linealidad**, para que esta tenga un aspecto y funcionalidad similar a una planilla de cálculo.
 
-## Funciones definidas 
+## Funciones  
 
 ### actualizarFunciones(selectedObject): 
 Actualiza los valores que se calculan automáticamente (rendimiento y linealidad) al editar o ingresar un valor de mAs utilizado en la planilla de resultados de la prueba de rendimiento.
