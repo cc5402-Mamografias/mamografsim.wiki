@@ -4,4 +4,4 @@
 - [Cambios estéticos](Cambios%20estéticos)
 - [Cambio en Panel de Control](Cambio%20en%20panel%20de%20control) para mejorar usabilidad
 - Propuesta de [Nuevas features](Features%20propuestas)
-- Migrar código de drag-ad-drop a [drag-drop-receptor.js](drag-drop-receptor.js)
+- Migrar código de drag-and-drop a [drag-drop-receptor.js](drag-drop-receptor.js)
