@@ -6,6 +6,6 @@ Para otorgarle a los usuarios la posibilidad de analizar sus resultados con más
 ### 2. Fluidez al ingresar resultados en la planilla
 En pruebas como la de rendimiento puede resultar engorroso ir realizando mediciones y luego ingresarlas en la planilla de resultado, pues se debe abrir y cerrar la planilla de resultados más de 60 veces antes de finalizar la prueba. Se propone que el tamaño y la posición de la planilla de resultados sea ajustable por el usuario, de tal forma que pueda realizar diferentes mediciones en el mamógrafo e irlas escribiendo en la planilla sin tener que cambiar la interfaz que se le muestra.
 
-### 3. Pantalla de Carga al disparar el mamógrafo
+### 3. Pantalla de Carga o Feedback Visual al disparar el mamógrafo
 
 Actualmente al realizar un disparo del mamógrafo el simulador no entrega pista visual o auditiva de que se ha realizado un disparo, en ese momento el simulador está realizando request a la API de Pykerma, por lo que la espera puede ser confusa para el usuario. Además realizarun disparo de un mamógrafo real se realiza en 2 pasos, uno donde comienza a girar (preparación) y luego se confirma el disparo. Sería bueno poder emular esta situación. 
