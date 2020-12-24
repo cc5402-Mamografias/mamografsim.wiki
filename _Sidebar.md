@@ -50,3 +50,4 @@
 - [Cambios estéticos](Cambios-estéticos)
 - [Features propuestas](Features-propuestas)
 - [Correcciones html](Correcciones-html)
+- [Zoom prueba imagen en visor imagen](Zoom-prueba-imagen-en-visor-imagen-(bug))
