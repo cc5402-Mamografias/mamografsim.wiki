@@ -11,3 +11,9 @@ En pruebas como la de rendimiento puede resultar engorroso ir realizando medicio
 Actualmente al realizar un disparo del mamógrafo el simulador no entrega pista visual o auditiva de que se ha realizado un disparo, en ese momento el simulador está realizando request a la API de Pykerma, por lo que la espera puede ser confusa para el usuario. Además realizarun disparo de un mamógrafo real se realiza en 2 pasos, uno donde comienza a girar (preparación) y luego se confirma el disparo. Sería bueno poder emular esta situación. 
 
 ### 4. Cambio en el Panel de Control
+
+El panel de control es el encargado de configurar los diferentes parámetros del mamógrafo. En particular se puede ajustar el kV y mAs a utilizar para realizar un disparo. Estos parámetros se pueden cambiar de forma manual (introduciendo el valor que se desea en la casilla que se muestra a la izquierda, o utilizando los botones (+ y -) de la izquierda).
+
+En este momento los botones que se encuentran a la derecha cambian el valor cuando se realiza un click. Se propone permitir el aumento o disminución de estos valores al mantener presionados los botones + y - .
+
+![image](https://user-images.githubusercontent.com/44006272/102793319-7c99ce80-4388-11eb-9829-27c3351665c9.png)
