@@ -8,7 +8,8 @@ La prueba aparece en el seleccionador de pruebas al usar el simulador si esta fu
 1. [Agregar prueba a la base de datos.](Agregar-prueba-a-la-base-de-datos)
 2. [Agregar prueba al formulario](Agregar-prueba-al-formulario)
 3. [Pasar información del formulario al simulador](Pasar-información-del-formulario-al-simulador)
-4. [Agregar herramientas necesarias](Agregar-herramienta) (Opcional)
-5. [Agregar pasos y plantilla de la prueba](Agregar-pasos-y-plantillas-de-resultados)
+4. [Agregar errores de la prueba (Opcional)](Agregar-errores)
+5. [Agregar herramientas necesarias](Agregar-herramienta) (Opcional)
+6. [Agregar pasos y plantilla de la prueba](Agregar-pasos-y-plantillas-de-resultados)
 
 ***
