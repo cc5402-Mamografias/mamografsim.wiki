@@ -38,7 +38,7 @@ Consideramos componentes de interfaz a los componentes que interactúan con el u
 - [control-panel.js](control-panel.js): Funciones para controlar el panel de control
 - [drag-drop-receptor](drag-drop-receptor)(drag-drop-receptor.js): Funciones para el drag and drop en la vista top-down
 - [panel-resultados.js](panel-resultados.js): Funciones para controlar el panel de resultados.
-- [plantillas.js)](plantillas.js): Funciones para controlar las plantillas. 
+- [plantillas.js](plantillas.js): Funciones para controlar las plantillas. 
 - [visor-imagen.js](visor-imagen.js): Controla el visualizar una imagen tomada por el mamógrafo. 
 - [vista-top-down](vista-top-down.js): Controla la vista desde arriba del plato del mamógrafo.
 - [vista.js](vista.js): Funciones para dibujar la interfaz en el canvas.
