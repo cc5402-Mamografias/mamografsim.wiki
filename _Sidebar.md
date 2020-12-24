@@ -39,7 +39,7 @@
 #### HTML: 
 - [interfaces.html](interfaces.html)
 - [html pasos](html-pasos)
-- [/plantillas/*.html](plantilla_prueba_*.html)
+- [html plantillas](html-plantillas)
 
 
 ### Otros
