@@ -24,7 +24,7 @@ Ejecuta el método drawMam del modulo [vista.js](https://github.com/cc5402-Mamog
 ### setearParams(kv, ma, md, fltr, anod):
 Actualiza los valores de kilovoltaja, miliamperios, modo de disparo, filtro y ánodo usando los valores ingresados en el panel de control.
 
-### setearHerramienta(herram, addon = false):
+### setHerramienta(herram, addon = false):
 Cambia la herramienta principal utilizada en el mamógrafo, primero revisando si se puede utilizar. Esto va a depender de la altura en la que se encuentra el compresor del mamógrafo. También se ingresa un valor booleano para indicar si se trata de una herramienta secundaria o no.
 
 ### activar():
