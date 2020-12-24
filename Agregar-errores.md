@@ -25,4 +25,6 @@ Los labels de cada opción solo importan en el formulario, donde el usuario los 
 Lo importante es que cada valor del arreglo (los valores `x`) se encuentren bien definidos en el archivo `valor-errores.js`
 
 ***
-### valor-errores.js
+## valor-errores.js
+
+La información sobre este módulo se encuentra [acá](https://github.com/cc5402-Mamografias/mamografsim/wiki/valor-errores.js)
