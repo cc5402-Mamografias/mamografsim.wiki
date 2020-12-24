@@ -1,6 +1,5 @@
 ## Descripción General
-Archivo con las clases que representan las distintas herramientas que se pueden utilizar en el mamógrafo.
-
+Archivo con las clases que representan las distintas herramientas que se pueden utilizar en el mamógrafo. 
 ## Clase AbstractTool
 Es la base para el resto de herramientas (clases que se describen en este archivo) y define los métodos que estas poseen. La interfaz definida por esta clase se detalla a continuación.
 
@@ -23,11 +22,11 @@ Entrega la altura que ocupa la herramienta en el mamógrafo.
 Representa la ausencia de herramienta en el mamógrafo.
 
 ## Clase Balanza
-Representa a la herramienta balanza y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**.
+Representa a la herramienta balanza y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**. Contiene una variable `this.toalla` que indica si se le añade la toalla encima.
 
 
 ## Clase Toalla
-Representa a la herramienta toalla y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**.
+Representa a la herramienta toalla y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**. Corresponde a una herramienta secundaria, y solo se puede seleccionar cuando la balanza esta seleccionada, para que esta cubra a la balanza.
 
 ## Clase Slab_20mm
 Representa a la herramienta Slabs de 20mm y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**.
@@ -40,14 +39,23 @@ Representa a la herramienta Slabs de 70mm y se utiliza para la prueba **Fuerza d
 
 ## Clase DetectRad
 
-Detector de radiación para la prueba de rendimiento y linealidad.
+Detector de radiación para la prueba **Rendmiento: Repetibilidad y Linealidad**.
 
 En actualizar, si se está tomando una mamografía, se realiza un request a [pyKerma](pyKerma) para obtener el valor del kerma en el aire. El request se hace a la dirección que indica la variable `pykerma_server`.
 
+Contiene una variable `this.colocada` que indica si la herramienta se encuentra bien posicionada encima de la mesa [receptora](drag-drop-receptor.js).
+
+### colocar(bool): 
+Cambia el estado de la variable `this.colocada` dependiendo si la herramienta se coloca en una posición correcta o incorrecta.
+
+
+
 ## Clase Termometro
+Representa la herramienta del termómetro. Actualmente no se utiliza para ninguna prueba.
 
 
 ## Clase Barometro
+Representa la herramienta del barómetro. Actualmente no se utiliza para ninguna prueba.
 
 
 ## Clase Fantoma
@@ -55,5 +63,11 @@ En actualizar, si se está tomando una mamografía, se realiza un request a [pyK
 Representa a un Fantoma con objeto de contraste para realizar la prueba de imagen.
 
 En actualizar, si se está tomando una mamografía, se realiza un request a [pyKerma](pyKerma) para obtener una imagen del objeto de contraste. El request se hace a la dirección que indica la variable `pykerma_server`.
+
+Contiene una variable `this.colocada` que indica si la herramienta se encuentra bien posicionada encima de la mesa [receptora](drag-drop-receptor.js). Ademas contiene una variable que indica si se esta presionando con una fuerza del rango correcto (`this.presionado`) y si el panel de control de la maquina tiene ingresados los parámetros correctos para el disparo de imagen (`this.parametros`).
+
+### colocar(bool): 
+Cambia el estado de la variable `this.colocada` dependiendo si la herramienta se coloca en una posición correcta o incorrecta.
+
 
 
