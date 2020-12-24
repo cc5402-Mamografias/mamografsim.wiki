@@ -13,6 +13,7 @@
 - [Agregar prueba a la base de datos.](Agregar-prueba-a-la-base-de-datos)
 - [Agregar prueba al formulario](Agregar-prueba-al-formulario)
 - [Pasar información del formulario al simulador](Pasar-información-del-formulario-al-simulador)
+- [Agregar nueva herramienta](Agregar-herramienta)
 
 ### Módulos
 - [main.js (M)](main.js)
