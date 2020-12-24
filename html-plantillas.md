@@ -4,7 +4,7 @@ Las plantillas corresponden a lo que debe llenar un tecnólogo médico realizand
 
 Cada plantilla está guardado con un nombre de formato (plantilla_prueba_*.html) dentro de la carpeta "plantillas".
 
-Para cada plantilla existe un módulo js auxiliar que ayuda a controlar el comportamiento de esta y de las funciones que debe realizar. Ver [plantilla-rendimiento.js](plantilla-rendimiento.js) [plantilla-imagen.js](plantilla-imagen.js)[plantillas.js](plantillas.js) 
+Para cada plantilla existe un módulo js auxiliar que ayuda a controlar el comportamiento de esta y de las funciones que debe realizar. Ver [plantilla-rendimiento.js](plantilla-rendimiento.js), [plantilla-imagen.js](plantilla-imagen.js), [plantillas.js](plantillas.js).
 
 
 ### Ejemplos de las plantillas actuales: 
