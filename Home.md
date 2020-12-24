@@ -3,6 +3,7 @@ Welcome to the mamografsim wiki!
 Hacer paginas (links muertos)
 - [Agregar pasos de la prueba](Agregar-pasos-de-la-prueba)
 - [Agregar plantilla de resultados](Agregar-plantilla-de-resultados)
+- [Agregar pasos y/o plantillas de resultados]()
 
 Hacer paginas (propuestas)
 - [Arquitectura del simulador](Arquitectura)
