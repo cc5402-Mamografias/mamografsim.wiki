@@ -22,7 +22,10 @@ El cuarto y último valor corresponde a un arreglo con las distintas opciónes d
 
 Los labels de cada opción solo importan en el formulario, donde el usuario los vé. Idealmente son descriptivos de que significa cada opción y no solo contienen el valor (Ej. `Alto` vs `La fuerza de compresión máxima es mayor al valor limite`)
 
-Lo importante es que cada valor del arreglo (los valores `x`) se encuentren bien definidos en el archivo `valor-errores.js`.
+Cabe destacar que este es un ejemplo ilustrativo y otros tipos de elementos de formulario (radio buttons, checkbox, etc) pueden tener formas ligeramente distintas de escribirse.
+
+Lo importante es que cada valor posible del error (los valores `x`) se encuentre bien definido en el archivo `valor-errores.js`.
+
 
 ***
 ## valor-errores.js
