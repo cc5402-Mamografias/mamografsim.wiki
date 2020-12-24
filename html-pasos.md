@@ -1,6 +1,6 @@
 ## Descripción General
 
-En esta carpeta se alojan las plantillas de los pasos de las diferentes pruebas. Todas las plantillas de pasos tienen un formato común (/pasos/*.html)
+En esta carpeta se alojan las plantillas de los pasos de las diferentes pruebas. Todas las plantillas de pasos tienen un formato común (/pasos/pasos_prueba_*.html)
 
 ### Formato: 
 
