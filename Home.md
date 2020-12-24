@@ -1,4 +1,5 @@
-Welcome to the mamografsim wiki!
+¡Bienvenido a la wiki del plugin mamografsim!
+
 
 Hacer paginas (links muertos)
 
