@@ -2,7 +2,6 @@
 
 ### Instalación
 - [Ambiente de Desarrollo](Instalacion---Ambiente-de-Desarrollo)
-- [Deploy (P)](Instalacion---Deploy)
 
 ### Arquitectura
 - [mamografsim (moodle-plugin)](mamografsim-(moodle-plugin))
