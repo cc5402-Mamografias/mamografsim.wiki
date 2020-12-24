@@ -10,7 +10,7 @@ Poseen un título en un div con clases 'titulo-panel' y 'titulo-seccion'. Por ej
  <div class="titulo-panel titulo-seccion"> Nueva Prueba </div>
 ```
 
-Todos los pasos van en una lista html de clase 'pasos-lista', luego cada paso corresponde a un elemento de la lista con clase paso, además el primer elemento debe tener clase paso-activo.
+Todos los pasos van en una lista html de clase `pasos-lista`. Cada paso corresponde a un elemento de la lista con clase `paso`, además el primer elemento debe tener clase `paso-activo`.
 
 
 ```
