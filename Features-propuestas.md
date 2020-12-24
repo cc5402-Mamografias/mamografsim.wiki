@@ -9,3 +9,5 @@ En pruebas como la de rendimiento puede resultar engorroso ir realizando medicio
 ### 3. Pantalla de Carga o Feedback Visual al disparar el mamógrafo
 
 Actualmente al realizar un disparo del mamógrafo el simulador no entrega pista visual o auditiva de que se ha realizado un disparo, en ese momento el simulador está realizando request a la API de Pykerma, por lo que la espera puede ser confusa para el usuario. Además realizarun disparo de un mamógrafo real se realiza en 2 pasos, uno donde comienza a girar (preparación) y luego se confirma el disparo. Sería bueno poder emular esta situación. 
+
+### 4. Cambio en el Panel de Control
