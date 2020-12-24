@@ -10,4 +10,4 @@ El método _cargarPrueba_ dentro de [main.js](main.js) se encarga de cargar los 
 
 Adicionalmente, se debe agregar una clase al archivo `plantillas.js` que herede de la clase PlantillaAbstracta, donde se deben setear las configuraciones deseadas de la plantilla. Esta clase debe generar un objeto en [main.js](main.js) dentro del metodo _selector_, que se debe guardar dentro del diccionario `plantilla_prueba`.
 
-Si la plantilla requiere que incluya valores que se puedan calcular automáticamente de forma dinámica (como en la prueba de rendimiento), lo recomendable es crear un modulo `plantilla-*.js` que contenga los métodos que se deseen (ejemplo: `plantilla-rendimiento.js`)
+Si la plantilla requiere que incluya valores que se puedan calcular automáticamente de forma dinámica (como en la prueba de rendimiento), lo recomendable es crear un modulo `plantilla-*.js` que contenga los métodos que se deseen (ejemplo: `plantilla-rendimiento.js`).
