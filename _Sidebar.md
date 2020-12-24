@@ -16,7 +16,7 @@
 - [Agregar pasos y plantillas de resultados](Agregar-pasos-y-plantillas-de-resultados)
 
 ### Módulos
-- [main.js (M)](main.js)
+- [main.js](main.js)
 - [maquina.js](maquina.js)
 - [herramientas.js](herramientas.js)
 - [habitacion.js](habitacion.js)
