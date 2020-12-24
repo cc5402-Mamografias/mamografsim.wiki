@@ -1,65 +1,29 @@
 ¡Bienvenido a la wiki del plugin mamografsim!
 
+Este plugin simula un mamógrafo que puede o no presentar defectos. Sobre este se pueden realizar pruebas de calidad para determinar si está funcionando correctamente. Esto permite a un estudiante experimentar como se realizan estas pruebas.
+
+***
+
 ### [Simulador](Simulador)
 
-### Instalación
-- [Ambiente de Desarrollo](Instalacion---Ambiente-de-Desarrollo)
+Descripción de las distintas vistas del simulador.
 
-### Arquitectura
-- [mamografsim (moodle-plugin)](mamografsim-(moodle-plugin))
-- [Simulador (JS)](Simulador-(JS))
-- [pyKerma](pyKerma)
+### [Ambiente de Desarrollo](Instalacion---Ambiente-de-Desarrollo)
+
+Cómo instalar las librerías y componentes necesarias para continuar el desarrollo del plugin.
+
+### [Arquitectura](mamografsim-(moodle-plugin))
+
+La forma en que está estructurado el plugin,
 
 ### [Crear pruebas](Crear-pruebas)
-- [Agregar prueba a la base de datos.](Agregar-prueba-a-la-base-de-datos)
-- [Agregar prueba al formulario](Agregar-prueba-al-formulario)
-- [Pasar información del formulario al simulador](Pasar-información-del-formulario-al-simulador)
-- [Agregar nueva herramienta](Agregar-herramienta)
-- [Agregar pasos y plantillas de resultados](Agregar-pasos-y-plantillas-de-resultados)
 
-### Módulos
-- [main.js (M)](main.js)
-- [maquina.js](maquina.js)
-- [herramientas.js](herramientas.js)
-- [habitacion.js](habitacion.js)
-- [pedal.js](pedal.js)
-- [utils.js](utils.js)
-- [vista.js](vista.js)
-- [valor-errores.js](valor-errores.js)
-- [control-panel.js](control-panel.js)
-- [panel-resultados.js](panel-resultados.js)
-- [botones-pasos.js](botones-pasos.js)
-- [visor-imagen.js](visor-imagen.js)
-- [vista-top-down.js](vista-top-down.js)
-- [drag-drop-receptor.js](drag-drop-receptor.js)
+Los pasos necesarios para agregar una nueva prueba al simulador.
 
-#### Plantillas:
-- [Descripción general](Plantilla-de-resultados)
-- [plantillas.js](plantillas.js)
-- [plantilla-imagen.js](plantilla-imagen.js)
-- [plantilla-rendimiento.js](plantilla-rendimiento.js)
+### [Plantillas](Plantilla-de-resultados)
 
-#### HTML: 
-- [interfaces.html](interfaces.html)
-- [html pasos](html-pasos)
-- [html plantillas](html-plantillas)
+Descripción de las plantillas que se rellenan al realizar una prueba de calidad.
 
+### Otros [Bugs conocidos y cambios propuestos](Bugs-conocidos-y-cambios-propuestos)
 
-### Otros
-- [lang/en/mamografsim.php](lang\en\mamografsim.php)
-- [Bugs conocidos y cambios propuestos](Bugs-conocidos-y-cambios-propuestos)
-- [Cambio en panel de control](Cambio-en-panel-de-control)
-- [Cambios estéticos](Cambios-estéticos)
-- [Features propuestas](Features-propuestas)
-- [Correcciones html](Correcciones-html)
-- [Zoom prueba imagen en visor imagen](Zoom-prueba-imagen-en-visor-imagen-(bug))
-
-
-Hacer paginas (links muertos)
-
-Hacer paginas (propuestas)
-- [Arquitectura del simulador](Arquitectura)
-- [Instalación Servidor - Deploy]()
-
-Paginas que no estan en la barra lateral
-- 
+Cambios que se deben o podrían realizar al simulador.
