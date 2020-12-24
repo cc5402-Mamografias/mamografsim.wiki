@@ -14,6 +14,7 @@
 - [Agregar prueba al formulario](Agregar-prueba-al-formulario)
 - [Pasar información del formulario al simulador](Pasar-información-del-formulario-al-simulador)
 - [Agregar nueva herramienta](Agregar-herramienta)
+- [Agregar pasos y/o plantillas de resultados](Agregar-pasos-y-o-plantillas-de-resultados)
 
 ### Módulos
 - [main.js (M)](main.js)
