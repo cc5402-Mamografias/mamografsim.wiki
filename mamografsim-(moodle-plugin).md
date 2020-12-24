@@ -7,9 +7,13 @@ El proyecto fue desarrollado como un plugin de moodle y como tal sigue las guide
 - Estructura de archivos: [https://docs.moodle.org/dev/Plugin_files](https://docs.moodle.org/dev/Plugin_files#)
 - Desarollo de módulos Javascript: [https://docs.moodle.org/dev/Javascript_Modules](https://docs.moodle.org/dev/Javascript_Modules)
 
+
+
 ## Estructura de archivos: 
 
 A continuación se explicará superficialmente la estructura de archivos del plugin, para más detalle sobre los archivos de moodle revise los link de la documentación y para más detalle sobre el código del simulador (JS) revise la documentación de los módulos.
+
+![https://user-images.githubusercontent.com/20688987/102940273-b6ed9380-448e-11eb-8afe-92827b4ea3f7.png](https://user-images.githubusercontent.com/20688987/102940273-b6ed9380-448e-11eb-8afe-92827b4ea3f7.png)
 
 
 - **amd/src/** : En esta carpeta se encuentran los módulos javascript ES6. El módulo principal es [main.js](main.js) (este es importado en view.php).
