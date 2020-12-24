@@ -14,7 +14,7 @@ Cómo instalar las librerías y componentes necesarias para continuar el desarro
 
 ### [Arquitectura](mamografsim-(moodle-plugin))
 
-La forma en que está estructurado el plugin,
+La forma en que está estructurado el plugin.
 
 ### [Crear pruebas](Crear-pruebas)
 
