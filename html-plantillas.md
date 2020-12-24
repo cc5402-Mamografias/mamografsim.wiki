@@ -2,6 +2,8 @@
 
 Las plantillas corresponden a lo que debe llenar un tecnólogo médico realizando un control de calidad de mamografía, estas dependen a la prueba de calidad específica que se este realizando. Las plantillas no siguen un template específico y se construyen lo más similar posible a las plantillas excel propuestas por el MinSal.
 
+Cada plantilla está guardado con un nombre de formato (plantilla_prueba_*.html) dentro de la carpeta "plantillas".
+
 Para cada plantilla existe un módulo js auxiliar que ayuda a controlar el comportamiento de esta y de las funciones que debe realizar. Ver [plantillas.js](plantillas.js) 
 
 
