@@ -1,0 +1,1 @@
+Al momento de medir los valores de ROI en el visor de la imagen, los valores de la desviación estándar cambian dependiendo de que tan cerca se vea la imagen a través del zoom. Gracias a esto, la prueba se puede realiza de forma correcta sin aplica zoom. Una solución rápida a esto seria deshabilitar el zoom.
