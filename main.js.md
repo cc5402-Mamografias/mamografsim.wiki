@@ -60,7 +60,7 @@ Modifica el estilo del elemento html *plantilla*, para mostrarlo u ocultarlo res
 
 Muestra la mesa del mamógrafo. Esto es necesario para colocar elementos en la posición adecuada en las pruebas de rendimiento y de imagen.
 
-### Función show_mesa_camara, show_mesa_fantoma
+### Funciones show_mesa_camara, show_mesa_fantoma
 
 Estas funciones se encargan de mostrar la interfaz de la vista superior del plato receptor del mamógrafo, para que el usuario pueda realizar el posicionamiento del detector de radiación y del objeto de contraste del fantoma respectivamente.
 
