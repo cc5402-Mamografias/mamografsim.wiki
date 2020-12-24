@@ -1,5 +1,5 @@
 ## Descripción General:
 
-Contiene todos los métodos de javascript relacionados a la implementación drag-and-drop de la vista superior del mamografo, para que el usuario pueda arrastrar herramientas a ciertas posiciones. Actualmente estas funciones también se encuentran definida en main.js y desde ahí se ejecutan, por lo que una posible mejora podría ser ejecutarlas desde este archivo para eliminar el código en main.js.
+Contiene todos los métodos de JavaScript relacionados a la implementación drag-and-drop de la vista superior del mamógrafo, para que el usuario pueda arrastrar herramientas a ciertas posiciones. Es usado por las herramientas [fantoma](herramientas.js#fantoma) y [detector](herramientas.js#detectrad).
 
-
+Actualmente estas funciones se encuentran duplicadas en [main](main.js) y desde ahí se ejecutan. En un futuro, se debe eliminar las funciones duplicadas de main y que se llamen las funciones importadas desde este archivo. Es esta la razón de que el diagrama en la [arquitectura del simulador](Simulador-(JS)) no incluya este archivo.
