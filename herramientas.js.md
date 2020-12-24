@@ -39,7 +39,7 @@ Representa a la herramienta Slabs de 70mm y se utiliza para la prueba **Fuerza d
 
 ## Clase DetectRad
 
-Detector de radiación para la prueba **Rendmiento: Repetibilidad y Linealidad**.
+Detector de radiación para la prueba **Rendimiento: Repetibilidad y Linealidad**.
 
 En actualizar, si se está tomando una mamografía, se realiza un request a [pyKerma](pyKerma) para obtener el valor del kerma en el aire. El request se hace a la dirección que indica la variable `pykerma_server`.
 
