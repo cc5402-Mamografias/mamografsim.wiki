@@ -11,8 +11,9 @@
 ### [Crear pruebas](Crear-pruebas)
 - [Agregar prueba a la base de datos.](Agregar-prueba-a-la-base-de-datos)
 - [Agregar prueba al formulario](Agregar-prueba-al-formulario)
+- [Agregar errores de la prueba](Agregar-errores) (Opcional)
 - [Pasar información del formulario al simulador](Pasar-información-del-formulario-al-simulador)
-- [Agregar nueva herramienta](Agregar-herramienta)
+- [Agregar nueva herramienta](Agregar-herramienta) (Opcional)
 - [Agregar pasos y plantillas de resultados](Agregar-pasos-y-plantillas-de-resultados)
 
 ### Módulos
