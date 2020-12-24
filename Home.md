@@ -24,6 +24,6 @@ Los pasos necesarios para agregar una nueva prueba al simulador.
 
 Descripción de las plantillas que se rellenan al realizar una prueba de calidad.
 
-### Otros [Bugs conocidos y cambios propuestos](Bugs-conocidos-y-cambios-propuestos)
+### [Bugs conocidos y cambios propuestos](Bugs-conocidos-y-cambios-propuestos)
 
 Cambios que se deben o podrían realizar al simulador.
