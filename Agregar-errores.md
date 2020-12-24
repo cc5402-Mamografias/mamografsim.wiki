@@ -22,7 +22,7 @@ El cuarto y último valor corresponde a un arreglo con las distintas opciónes d
 
 Los labels de cada opción solo importan en el formulario, donde el usuario los vé. Idealmente son descriptivos de que significa cada opción y no solo contienen el valor (Ej. `Alto` vs `La fuerza de compresión máxima es mayor al valor limite`)
 
-Cabe destacar que este es un ejemplo ilustrativo y otros tipos de elementos de formulario (radio buttons, checkbox, etc) pueden tener formas ligeramente distintas de escribirse.
+Cabe destacar que este es un ejemplo ilustrativo y otros tipos de elementos de formulario (radio buttons, checkbox, etc) pueden tener formas ligeramente distintas de escribirse (Leer [Moodle form definition](https://docs.moodle.org/dev/lib/formslib.php_Form_Definition#Use_Fieldsets_to_group_Form_Elements) para saber más)
 
 Lo importante es que cada valor posible del error (los valores `x`) se encuentre bien definido en el archivo `valor-errores.js`.
 
