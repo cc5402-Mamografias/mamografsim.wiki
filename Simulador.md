@@ -31,7 +31,7 @@ Esta sección describe los pasos que debe seguir el usuario para completar la pr
 
 Bajo el texto, se encuentran dos botones que permiten avanzar y retroceder en los pasos libremente. Además, permite realizar *scroll* para bajar o subir dentro de la sección si es que el texto que describe el paso es muy extenso.
 
-![Pasos de la Prueba](https://user-images.githubusercontent.com/21973732/102796556-37c46680-438d-11eb-9c59-230d5317780f.png)
+![Pasos de la Prueba](https://user-images.githubusercontent.com/21973732/103099742-7147dc80-45ee-11eb-9749-72e50a29ee9b.png)
 
 ### Panel de Control del Mamógrafo
 
