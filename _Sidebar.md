@@ -31,13 +31,13 @@
 - [vista-top-down.js](vista-top-down.js)
 - [drag-drop-receptor.js](drag-drop-receptor.js)
 
-#### Plantillas:
+### Plantillas:
 - [Descripción general](Plantilla-de-resultados)
 - [plantillas.js](plantillas.js)
 - [plantilla-imagen.js](plantilla-imagen.js)
 - [plantilla-rendimiento.js](plantilla-rendimiento.js)
 
-#### HTML: 
+### HTML: 
 - [interfaces.html](interfaces.html)
 - [html pasos](html-pasos)
 - [html plantillas](html-plantillas)
