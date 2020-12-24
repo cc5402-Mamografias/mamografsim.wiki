@@ -28,6 +28,7 @@ Se ejecuta cada vez que hay un click en el canvas, para asegurar de que efectiva
 
 ### Método onMouseMove
 
+Modifica el cursor del mouse para desplegar un ícono distinto al puntero, sobre aquellos elementos del mamógrafo con los que se puede interactuar. 
 
 ### Método releaseCanvasClick
 
