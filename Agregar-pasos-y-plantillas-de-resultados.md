@@ -1,4 +1,4 @@
-Cada prueba dentro del simulador tendrá un archivo html que contendrá los [pasos de la prueba](html-pasos), y otro archivo con la [plantilla de la prueba](html-plantillas). Estos deben ser guardados con los nombres `pasos_prueba_*.html` dentro de la carpeta `pasos` y `plantilla_prueba_*.html` dentro de la carpeta `plantillas` respectivamente, donde * corresponde al nombre identificador de la prueba dentro de la base de datos. 
+Cada prueba dentro del simulador tendrá un archivo html que contendrá los [pasos de la prueba](html-pasos), y otro archivo con la [plantilla de la prueba](html-plantillas). Estos deben ser guardados con los nombres `pasos_prueba_*.html` dentro de la carpeta `pasos` y `plantilla_prueba_*.html` dentro de la carpeta `plantillas` respectivamente, donde * corresponde al nombre identificador de la prueba dentro de la base de datos. (ejemplo: para la prueba de rendimiento, el nombre de la prueba en la base de datos es `rendimiento`, por lo que los archivos relacionados se llamarían `pasos_prueba_rendimiento.html` y `plantilla_prueba_rendimiento.html`.
 
 ## Pasos
 
