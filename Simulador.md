@@ -76,7 +76,7 @@ Notar que algunas herramientas requieren ser posicionadas de manera particular; 
 
 En esta sección se muestran los resultados de las distintas interacciones del mamógrafo y sus herramientas Por ejemplo, la balanza mostrará la fuerza de compresión que se mide.
 
-![Resultados](https://user-images.githubusercontent.com/22508602/102827911-39f4e800-43c2-11eb-8b7c-3eef76e60d50.png)
+![Resultados](https://user-images.githubusercontent.com/22508602/103091261-5f584080-45d2-11eb-83cc-ce2915061953.png)
 
 El botón **Hoja de Resultados** muestra la plantilla de resultados que se debe rellenar con los valores obtenidos al ir realizando la prueba. Se puede leer más en profundidad sobre esta [aquí](Plantilla-de-resultados)
 
@@ -94,7 +94,7 @@ Esta interfaz solo se encuentra disponible para ciertas interacciones de herrami
 
 ![Vista top detector](https://user-images.githubusercontent.com/21973732/102897451-c6e18500-4446-11eb-884d-bcdb8fbb262f.png)
 
-La herramienta solo se puede usar correctamente si la posición escogida es la correcta, según los pasos indicados en la sección de Pasos de la prueba. Esto puede comprobarse presionando el botón "Verificar Posición".
+La herramienta solo se puede usar correctamente si la posición escogida es la correcta, según los pasos indicados en la sección de Pasos de la prueba. Esto puede comprobarse presionando el botón "Verificar Posición". A continuación, se pueden ver los mensajes asociados.
 
 ![correcta](https://user-images.githubusercontent.com/21973732/102899462-abc44480-4449-11eb-8874-99d27a4e5862.png)
 
