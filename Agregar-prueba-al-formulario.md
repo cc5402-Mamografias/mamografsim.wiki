@@ -22,3 +22,4 @@ El texto del header es el obtenido con `get_string('nombre_del_header', 'mod_mam
 
 Luego se deben agregar los elementos del formulario. (Ej. Select).
 Para ello leer [Moodle form definition](https://docs.moodle.org/dev/lib/formslib.php_Form_Definition#Use_Fieldsets_to_group_Form_Elements).
+Para más información sobre agregar errores leer [Agregar errores](Agregar-errores).
