@@ -6,8 +6,8 @@ Es la base para el resto de herramientas (clases que se describen en este archiv
 ### actualizar(estado): 
 Recibe el estado del [mamógrafo](maquina.js) y hace los cambios correspondientes en la herramienta (ej: guardar fuerza ejercida).
 
-### dibujar(): 
-Dibuja la herramienta en la vista del mamógrafo.
+### dibujar(ctx): 
+Dibuja la herramienta en la vista del mamógrafo. Necesita el contexto del canvas en el cual se va a dibujar la herramienta.
 
 ### getResultado(): 
 Entrega la información a mostrar en el recuadro de resultados del simulador.
@@ -64,7 +64,7 @@ Representa a un Fantoma con objeto de contraste para realizar la prueba de image
 
 En actualizar, si se está tomando una mamografía, se realiza un request a [pyKerma](pyKerma) para obtener una imagen del objeto de contraste. El request se hace a la dirección que indica la variable `pykerma_server`.
 
-Contiene una variable `this.colocada` que indica si la herramienta se encuentra bien posicionada encima de la mesa [receptora](drag-drop-receptor.js). Ademas contiene una variable que indica si se esta presionando con una fuerza del rango correcto (`this.presionado`) y si el panel de control de la maquina tiene ingresados los parámetros correctos para el disparo de imagen (`this.parametros`).
+Contiene una variable `this.colocada` que indica si la herramienta se encuentra bien posicionada encima de la mesa [receptora](drag-drop-receptor.js). Además contiene una variable que indica si se esta presionando con una fuerza del rango correcto (`this.presionado`) y si el panel de control de la maquina tiene ingresados los parámetros correctos para el disparo de imagen (`this.parametros`).
 
 ### colocar(bool): 
 Cambia el estado de la variable `this.colocada` dependiendo si la herramienta se coloca en una posición correcta o incorrecta.
