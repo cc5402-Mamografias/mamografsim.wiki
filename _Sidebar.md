@@ -49,3 +49,4 @@
 - [Cambio en panel de control](Cambio-en-panel-de-control)
 - [Cambios estéticos](Cambios-estéticos)
 - [Features propuestas](Features-propuestas)
+- [Correcciones html](Correcciones-html)
