@@ -6,4 +6,7 @@
 - Propuesta de [Nuevas features](Features%20propuestas)
 - Migrar código de drag-and-drop a [drag-drop-receptor.js](drag-drop-receptor.js)
 - [Correcciones html](Correcciones-html)
+
+# __Bugs conocidos__
+
 - [Zoom prueba imagen en visor imagen](Zoom-prueba-imagen-en-visor-imagen-(bug))
