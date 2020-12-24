@@ -6,7 +6,7 @@ Se pueden agregar errores de cualquier forma que lo permita Moodle (por ejemplo,
 Lo importante es que al agregar el error, los valores que puede este puede tomar estén en el archivo `valor-errores.js` presente en `amd/src`.
 
 Para facilitar el entendimiento, se usará el error de compresión máxima de la prueba de compresión como ejemplo.
-
+![compresión](https://user-images.githubusercontent.com/30818940/103104710-939a2400-4607-11eb-8e25-842abff317ae.png)
 
 El error se obtiene en el formulario de la siguiente forma:
 
@@ -16,4 +16,13 @@ El primer valor de `addElement` corresponde al tipo de elemento de formulario qu
 
 El segundo valor, `'errorvis` corresponde al nombre del error que se guardará en la base de datos. Este es el nombre que se usa al [Pasar información del formulario al simulador](Pasar-información-del-formulario-al-simulador). 
 
-El tercer valor corresponde al label
+El tercer valor corresponde al label del error en el formulario. En este caso `'Error indicador fuerza compresión'`.
+
+El cuarto y último valor corresponde a un arreglo con las distintas opciónes del selector. El arreglo contiene pares `x=>y` donde `x` corresponde al valor que se guarda en la base de datos al seleccionar esa opción e `y` corresponde al label de la opción.
+
+Los labels de cada opción solo importan en el formulario, donde el usuario los vé. Idealmente son descriptivos de que significa cada opción y no solo contienen el valor (Ej. `Alto` vs `La fuerza de compresión máxima es mayor al valor limite`)
+
+Lo importante es que cada valor del arreglo (los valores `x`) se encuentren bien definidos en el archivo `valor-errores.js`
+
+***
+### valor-errores.js
