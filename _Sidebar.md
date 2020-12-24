@@ -44,7 +44,7 @@
 
 
 ### Otros
-- [lang/en/mamografsim.php (M)](lang\en\mamografsim.php)
+- [lang/en/mamografsim.php](lang\en\mamografsim.php)
 - [Bugs conocidos y cambios propuestos](Bugs-conocidos-y-cambios-propuestos)
 - [Cambio en panel de control](Cambio-en-panel-de-control)
 - [Cambios estéticos](Cambios-estéticos)
