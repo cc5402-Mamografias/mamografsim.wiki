@@ -13,6 +13,7 @@
 - [Agregar prueba al formulario](Agregar-prueba-al-formulario)
 - [Agregar errores de la prueba (Opcional)](Agregar-errores) 
 - [Pasar información del formulario al simulador](Pasar-información-del-formulario-al-simulador)
+- [Agregar información de pruebas a archivos principales]()
 - [Agregar nueva herramienta (Opcional)](Agregar-herramienta) 
 - [Agregar pasos y plantillas de resultados](Agregar-pasos-y-plantillas-de-resultados)
 
