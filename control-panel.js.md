@@ -26,5 +26,11 @@ Obtiene los parámetros desde el panel de control, y utilizando la función *set
 ### setearOnClick(id, fun):
 Asigna la función *fun* al elemento *id*, de manera que al hacer click en este elemento se ejecute *fun*.
 
+### setearOnClickandTempBlock(id, fun):
+Realiza lo mismo que **setearOnClick** y además deshabilita el botón por un segundo.
+
+### setearOnClickandHold(id, fun):
+Realiza lo mismo que **setearOnClick** pero además permite que el botón se clickee múltiples veces consecutivas si se mantiene presionado por medio segundo.
+
 ### init():
 Inicializa los botones del panel de control, utilizando la función *setearOnClick(id, fun)* para cada elemento pertinente del panel de control. 
