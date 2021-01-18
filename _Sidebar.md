@@ -19,6 +19,7 @@
 
 ### Módulos
 - [main.js](main.js)
+- [main-aux.js](main-aux.js)
 - [maquina.js](maquina.js)
 - [herramientas.js](herramientas.js)
 - [habitacion.js](habitacion.js)
