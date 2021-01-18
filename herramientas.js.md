@@ -24,26 +24,35 @@ Representa la ausencia de herramienta en el mamógrafo.
 ## Clase Balanza
 Representa a la herramienta balanza y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**. Contiene una variable `this.toalla` que indica si se le añade la toalla encima.
 
-
 ## Clase Toalla
 Representa a la herramienta toalla y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**. Corresponde a una herramienta secundaria, y solo se puede seleccionar cuando la balanza esta seleccionada, para que esta cubra a la balanza.
 
+## Clase PlacaExt
+Representa a la placa de aluminio que se debe colocar en la mesa receptora en ciertas pruebas de radiación. A diferencia de otras herramientas principales, esta se puede colocar aparte de otras herramientas y no las reemplaza. 
+
+## Clase FiltroAl_03
+Representa a un filtro de aluminio de 0.3 [mm], y funciona como una herramienta secundaria. Solo se puede seleccionar cuando el detector de radiación esta seleccionado, para que cubra a este.
+
+## Clase FiltroAl_04
+Representa a un filtro de aluminio de 0.4 [mm], y funciona como una herramienta secundaria. Solo se puede seleccionar cuando el detector de radiación esta seleccionado, para que cubra a este.
+
 ## Clase Slab_20mm
-Representa a la herramienta Slabs de 20mm y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**.
+Representa a la herramienta Slabs de 20mm y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor** y **Determinación del Kerma en Superficie de Entrada y Dosis Glandular Media**.
 
 ## Clase Slab_45mm
-Representa a la herramienta Slabs de 45mm y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**.
+Representa a la herramienta Slabs de 45mm y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor** y **Determinación del Kerma en Superficie de Entrada y Dosis Glandular Media**.
 
 ## Clase Slab_70mm
-Representa a la herramienta Slabs de 70mm y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor**.
+Representa a la herramienta Slabs de 70mm y se utiliza para la prueba **Fuerza de Compresión y Precisión de Espesor** y **Determinación del Kerma en Superficie de Entrada y Dosis Glandular Media**.
 
 ## Clase DetectRad
-
-Detector de radiación para la prueba **Rendimiento: Repetibilidad y Linealidad**.
+Detector de radiación que se utiliza para varias pruebas.
 
 En actualizar, si se está tomando una mamografía, se realiza un request a [pyKerma](pyKerma) para obtener el valor del kerma en el aire. El request se hace a la dirección que indica la variable `pykerma_server`.
 
 Contiene una variable `this.colocada` que indica si la herramienta se encuentra bien posicionada encima de la mesa [receptora](drag-drop-receptor.js).
+
+También contiene otras variables de estado como `this.alturacorrecta` que indica que el compresor esta bien posicionado para la prueba de HVL, o `this.placa` para indicar que la placa de aluminio se encuentra en la mesa receptora.
 
 ### colocar(bool): 
 Cambia el estado de la variable `this.colocada` dependiendo si la herramienta se coloca en una posición correcta o incorrecta.
@@ -57,6 +66,8 @@ Representa la herramienta del termómetro. Actualmente no se utiliza para ningun
 ## Clase Barometro
 Representa la herramienta del barómetro. Actualmente no se utiliza para ninguna prueba.
 
+## Clase CintaMetrica
+Representa la herramienta de la cinta métrica, y actualmente se utiliza para la prueba **Filtración y Espesor Hemirreductor (EHR o AVL)** para situar el compresor a una altura adecuada.
 
 ## Clase Fantoma
 
