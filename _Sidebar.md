@@ -23,7 +23,6 @@
 - [maquina.js](maquina.js)
 - [herramientas.js](herramientas.js)
 - [habitacion.js](habitacion.js)
-- [pedal.js](pedal.js)
 - [utils.js](utils.js)
 - [vista.js](vista.js)
 - [valor-errores.js](valor-errores.js)
