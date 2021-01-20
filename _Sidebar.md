@@ -38,6 +38,8 @@
 - [plantillas.js](plantillas.js)
 - [plantilla-imagen.js](plantilla-imagen.js)
 - [plantilla-rendimiento.js](plantilla-rendimiento.js)
+- [plantilla-hemirreductor.js](plantilla-hemirreductor.js)
+- [plantilla-kermadgm.js](plantilla-kermadgm.js)
 
 #### HTML: 
 - [interfaces.html](interfaces.html)
