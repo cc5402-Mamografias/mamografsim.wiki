@@ -64,7 +64,7 @@ Aquí es donde se seleccionan las herramientas a usar sobre el mamógrafo. Al ha
 
 ![Herramientas](https://imgur.com/h7nylJ7.png)
 
-El botón **Ver más Info Herramientas** abre una interfaz de herramientas expandida, para poder ver todas las herramientas disponibles en una vista más grande.
+El botón **Ver más Info Herramientas** abre una interfaz de herramientas expandida, para poder ver todas las herramientas disponibles en una vista más grande. Además, se despliega mayor información de estas como por ejemplo su material, composición, entre otros.
 
 ![Herramientas expandidas](https://imgur.com/ytXynO4.png)
 
