@@ -8,6 +8,8 @@ El manejo del contenido y las funcionalidades que posee cada planilla de resulta
 
 La generación de retroalimentación y las configuraciones necesarias para que esta se observe en pantalla se encuentran especificadas [aquí](plantillas.js).
 
+Además, esta plantilla se puede desplegar en una ventana aparte del navegador, para facilitar la realización de las pruebas. Para ello, se debe clickear el botón verde de la esquina superior derecha con el texto "Desplegar plantilla".
+
 
 
 
