@@ -17,7 +17,7 @@ Se puede observar que la interfaz se divide en 5 secciones:
 
 Además, existen botones que abren otras interfaces y/o no corresponden a las secciones anteriores:
 - **Volver**: Regresar a la selección de pruebas.
-- **Ver más Herramientas**: Despliega el conjunto completo de herramientas disponibles.
+- **Ver más Info Herramientas**: Despliega el conjunto completo de herramientas disponibles.
 - **Hoja de Resultados**: Abrir la plantilla para ingresar los resultados obtenidos.
 - [**Vista Superior Receptor de Mama**](#Vista-Superior-Receptor-de-Mama): Permite posicionar ciertas herramientas sobre el plato receptor.
 
@@ -62,11 +62,11 @@ Ambos sirven para subir o bajar el compresor. Los pedales corresponden al movimi
 
 Aquí es donde se seleccionan las herramientas a usar sobre el mamógrafo. Al hacer click en un botón, la herramienta correspondiente se coloca en el lugar adecuado.
 
-![Herramientas](https://user-images.githubusercontent.com/22508602/102821154-5a6a7580-43b5-11eb-9279-6afb576627a5.png)
+![Herramientas](https://imgur.com/h7nylJ7.png)
 
-El botón **Ver más herramientas** abre una interfaz de herramientas expandida, para poder ver todas las herramientas disponibles en una vista más grande.
+El botón **Ver más Info Herramientas** abre una interfaz de herramientas expandida, para poder ver todas las herramientas disponibles en una vista más grande.
 
-![Herramientas expandidas](https://user-images.githubusercontent.com/22508602/102827092-b25aa980-43c0-11eb-865c-ec87858a37b0.jpg)
+![Herramientas expandidas](https://imgur.com/ytXynO4.png)
 
 Notar que algunas herramientas requieren ser posicionadas de manera particular; estas, modificarán la vista del mamógrafo, incluyendo un botón adicional con nombre "Ver Mesa" que permitirá posicionar la herramienta de forma adecuada en otra [interfaz](#Vista-Superior-Receptor-de-Mama). 
 
@@ -80,7 +80,7 @@ En esta sección se muestran los resultados de las distintas interacciones del m
 
 El botón **Hoja de Resultados** muestra la plantilla de resultados que se debe rellenar con los valores obtenidos al ir realizando la prueba. Se puede leer más en profundidad sobre esta [aquí](Plantilla-de-resultados)
 
-![Plantilla Resultados](https://user-images.githubusercontent.com/22508602/102828519-b805be80-43c3-11eb-82b2-620f2462b461.jpg)
+![Plantilla Resultados](https://imgur.com/VW4YykK.png)
 
 ***
 
