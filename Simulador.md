@@ -6,7 +6,7 @@ La primera interfaz que se muestra al ejecutar una instancia del plugin, es la d
 
  A continuación, se muestra cómo se ve una instancia del simulador:
 
-![Imagen del Simulador](https://user-images.githubusercontent.com/21973732/103099652-1d3cf800-45ee-11eb-8a85-b80e8840b423.png)
+![Imagen del Simulador](https://imgur.com/AZ27P2v.png)
 
 Se puede observar que la interfaz se divide en 5 secciones:
 - [**Pasos de la Prueba**](#pasos-de-la-prueba) 
